@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_12_30PM.pdf",
-"report_time": "2026-11-28 12:30:00",
-"fetched_at": "2026-11-28T17:33:52.854392+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_03_45PM.pdf",
+"report_time": "2026-11-28 15:45:00",
+"fetched_at": "2026-11-28T20:53:59.583470+00:00",
 "rows": [
 {
 "team": "ORL",
@@ -13,7 +13,7 @@
 {
 "team": "ORL",
 "player": "Anthony Black",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Back soreness",
 "matchup": "ORL@WAS"
 },
@@ -68,6 +68,13 @@
 },
 {
 "team": "WAS",
+"player": "Anthony Davis",
+"status": "Questionable",
+"reason": "Injury/Illness - Illness",
+"matchup": "ORL@WAS"
+},
+{
+"team": "WAS",
 "player": "Felix Okpara",
 "status": "Out",
 "reason": "G League - Two- Way",
@@ -88,6 +95,41 @@
 "matchup": "ORL@WAS"
 },
 {
+"team": "BKN",
+"player": "Tyler Bilodeau",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "BKN@CHA"
+},
+{
+"team": "BKN",
+"player": "Joshua Jefferson",
+"status": "Out",
+"reason": "G League - On Assignment",
+"matchup": "BKN@CHA"
+},
+{
+"team": "BKN",
+"player": "Drake Powell",
+"status": "Out",
+"reason": "G League - On Assignment",
+"matchup": "BKN@CHA"
+},
+{
+"team": "BKN",
+"player": "Nolan Traore",
+"status": "Out",
+"reason": "Injury/Illness - Right Hamstring Strain",
+"matchup": "BKN@CHA"
+},
+{
+"team": "BKN",
+"player": "Moritz Wagner",
+"status": "Out",
+"reason": "Injury/Illness - Left Knee Injury Management",
+"matchup": "BKN@CHA"
+},
+{
 "team": "CHA",
 "player": "Michael Ajayi",
 "status": "Out",
@@ -97,7 +139,7 @@
 {
 "team": "CHA",
 "player": "Grayson Allen",
-"status": "Questionable",
+"status": "Probable",
 "reason": "Concussion Protocol",
 "matchup": "BKN@CHA"
 },
@@ -118,7 +160,7 @@
 {
 "team": "CHA",
 "player": "Ryan Kalkbrenner",
-"status": "Probable",
+"status": "Available",
 "reason": "Injury/Illness - Left Hip Soreness / Tightness",
 "matchup": "BKN@CHA"
 },
@@ -137,6 +179,41 @@
 "matchup": "BKN@CHA"
 },
 {
+"team": "IND",
+"player": "Johnny Furphy",
+"status": "Out",
+"reason": "Injury/Illness - Right ACL Repair / Surgery",
+"matchup": "IND@CHI"
+},
+{
+"team": "IND",
+"player": "Tyrese Haliburton",
+"status": "Out",
+"reason": "Injury/Illness - Left Hamstring Strain",
+"matchup": "IND@CHI"
+},
+{
+"team": "IND",
+"player": "Quenton Jackson",
+"status": "Out",
+"reason": "Personal Reasons",
+"matchup": "IND@CHI"
+},
+{
+"team": "IND",
+"player": "T.J. McConnell",
+"status": "Questionable",
+"reason": "Injury/Illness - Left Hamstring Injury Management",
+"matchup": "IND@CHI"
+},
+{
+"team": "IND",
+"player": "Ben Sheppard",
+"status": "Out",
+"reason": "Injury/Illness - Left Meniscus Surgery",
+"matchup": "IND@CHI"
+},
+{
 "team": "CHI",
 "player": "Tobe Awaka",
 "status": "Out",
@@ -148,6 +225,13 @@
 "player": "Noa Essengue",
 "status": "Probable",
 "reason": "Injury/Illness - Right Thumb Sprain",
+"matchup": "IND@CHI"
+},
+{
+"team": "CHI",
+"player": "Josh Giddey",
+"status": "Questionable",
+"reason": "Injury/Illness - Right Ankle Soreness",
 "matchup": "IND@CHI"
 },
 {
@@ -174,7 +258,7 @@
 {
 "team": "CHI",
 "player": "Dailyn Swain",
-"status": "Out",
+"status": "Questionable",
 "reason": "G League - On Assignment",
 "matchup": "IND@CHI"
 },
@@ -235,6 +319,90 @@
 "matchup": "OKC@MIL"
 },
 {
+"team": "MIL",
+"player": "Tyler Herro",
+"status": "Out",
+"reason": "Injury/Illness - Right Foot Inflammation / Soreness",
+"matchup": "OKC@MIL"
+},
+{
+"team": "MIL",
+"player": "Kasparas Jakucionis",
+"status": "Out",
+"reason": "Injury/Illness - Left Ankle Tenosynovitis",
+"matchup": "OKC@MIL"
+},
+{
+"team": "MIL",
+"player": "Jaime Jaquez Jr.",
+"status": "Out",
+"reason": "Injury/Illness - Right Ankle",
+"matchup": "OKC@MIL"
+},
+{
+"team": "MIL",
+"player": "Kyle Kuzma",
+"status": "Out",
+"reason": "Injury/Illness - Left Foot Inflammation / Soreness",
+"matchup": "OKC@MIL"
+},
+{
+"team": "MIL",
+"player": "Bogoljub Markovic",
+"status": "Out",
+"reason": "G League - On Assignment",
+"matchup": "OKC@MIL"
+},
+{
+"team": "PHI",
+"player": "Dominick Barlow",
+"status": "Out",
+"reason": "Injury/Illness - Low Back Injury Management",
+"matchup": "PHI@HOU"
+},
+{
+"team": "PHI",
+"player": "Jaylen Brown",
+"status": "Out",
+"reason": "Injury/Illness - Left Hamstring Injury Management",
+"matchup": "PHI@HOU"
+},
+{
+"team": "PHI",
+"player": "Kentavious Caldwell- Pope",
+"status": "Questionable",
+"reason": "Injury/Illness - Left Hand Sprain",
+"matchup": "PHI@HOU"
+},
+{
+"team": "PHI",
+"player": "Joel Embiid",
+"status": "Out",
+"reason": "Injury/Illness - Right Foot Plantar Fascia Injury Management",
+"matchup": "PHI@HOU"
+},
+{
+"team": "PHI",
+"player": "Ariel Hukporti",
+"status": "Out",
+"reason": "Injury/Illness - Right Achilles Tendon Rupture / Tear",
+"matchup": "PHI@HOU"
+},
+{
+"team": "PHI",
+"player": "LeBron James",
+"status": "Out",
+"reason": "Injury/Illness - Low Back/Sciatica Management",
+"matchup": "PHI@HOU"
+},
+{
+"team": "PHI",
+"player": "Dean Wade",
+"status": "Out",
+"reason": "Injury/Illness - Left Hamstring Injury Management",
+"matchup": "PHI@HOU"
+},
+{
 "team": "HOU",
 "player": "Steven Adams",
 "status": "Out",
@@ -254,6 +422,41 @@
 "status": "Out",
 "reason": "G League - Two- Way",
 "matchup": "PHI@HOU"
+},
+{
+"team": "CLE",
+"player": "Zack Austin",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "MIA@CLE"
+},
+{
+"team": "CLE",
+"player": "Khalifa Diop",
+"status": "Out",
+"reason": "G League - On Assignment",
+"matchup": "MIA@CLE"
+},
+{
+"team": "CLE",
+"player": "Evan Mobley",
+"status": "Out",
+"reason": "Injury/Illness - Left Great Toe Sprain",
+"matchup": "MIA@CLE"
+},
+{
+"team": "CLE",
+"player": "Nae'Qwan Tomlin",
+"status": "Out",
+"reason": "Injury/Illness - Low Back Stress Reaction",
+"matchup": "MIA@CLE"
+},
+{
+"team": "CLE",
+"player": "Ernest Udeh Jr.",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "MIA@CLE"
 }
 ]
 }
