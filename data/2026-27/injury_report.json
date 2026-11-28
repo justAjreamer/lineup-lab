@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_03_45PM.pdf",
-"report_time": "2026-11-28 15:45:00",
-"fetched_at": "2026-11-28T20:53:59.583470+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_05_00PM.pdf",
+"report_time": "2026-11-28 17:00:00",
+"fetched_at": "2026-11-28T22:13:09.487278+00:00",
 "rows": [
 {
 "team": "ORL",
@@ -69,7 +69,7 @@
 {
 "team": "WAS",
 "player": "Anthony Davis",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Illness",
 "matchup": "ORL@WAS"
 },
@@ -139,7 +139,7 @@
 {
 "team": "CHA",
 "player": "Grayson Allen",
-"status": "Probable",
+"status": "Available",
 "reason": "Concussion Protocol",
 "matchup": "BKN@CHA"
 },
@@ -424,6 +424,41 @@
 "matchup": "PHI@HOU"
 },
 {
+"team": "MIA",
+"player": "Giannis Antetokounmpo",
+"status": "Available",
+"reason": "Injury/Illness - Right Groin Tendinitis",
+"matchup": "MIA@CLE"
+},
+{
+"team": "MIA",
+"player": "Tre Donaldson",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "MIA@CLE"
+},
+{
+"team": "MIA",
+"player": "Simone Fontecchio",
+"status": "Available",
+"reason": "Injury/Illness - Bilateral Foot Soreness",
+"matchup": "MIA@CLE"
+},
+{
+"team": "MIA",
+"player": "Vladislav Goldin",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "MIA@CLE"
+},
+{
+"team": "MIA",
+"player": "Andrew Wiggins",
+"status": "Available",
+"reason": "Injury/Illness - Right Ankle Impingement",
+"matchup": "MIA@CLE"
+},
+{
 "team": "CLE",
 "player": "Zack Austin",
 "status": "Out",
@@ -457,6 +492,167 @@
 "status": "Out",
 "reason": "G League - Two- Way",
 "matchup": "MIA@CLE"
+},
+{
+"team": "ATL",
+"player": "Rafael Castro",
+"status": "Doubtful",
+"reason": "G League - Two- Way",
+"matchup": "ATL@NYK"
+},
+{
+"team": "ATL",
+"player": "Mouhamed Gueye",
+"status": "Out",
+"reason": "Injury/Illness - Left Foot Fracture",
+"matchup": "ATL@NYK"
+},
+{
+"team": "ATL",
+"player": "Jock Landale",
+"status": "Out",
+"reason": "Injury/Illness - Right Great Toe Sprain",
+"matchup": "ATL@NYK"
+},
+{
+"team": "ATL",
+"player": "CJ McCollum",
+"status": "Out",
+"reason": "Injury/Illness - Left Calf Strain",
+"matchup": "ATL@NYK"
+},
+{
+"team": "ATL",
+"player": "Asa Newell",
+"status": "Out",
+"reason": "Injury/Illness - Left Great Toe Surgery",
+"matchup": "ATL@NYK"
+},
+{
+"team": "ATL",
+"player": "Henri Veesaar",
+"status": "Out",
+"reason": "Injury/Illness - Right ACL Repair / Surgery",
+"matchup": "ATL@NYK"
+},
+{
+"team": "ATL",
+"player": "Jalen Wilson",
+"status": "Doubtful",
+"reason": "G League - Two- Way",
+"matchup": "ATL@NYK"
+},
+{
+"team": "DEN",
+"player": "DaRon Holmes II",
+"status": "Out",
+"reason": "G League - On Assignment",
+"matchup": "DEN@TOR"
+},
+{
+"team": "DEN",
+"player": "Bryce Hopkins",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "DEN@TOR"
+},
+{
+"team": "DEN",
+"player": "Cam Whitmore",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "DEN@TOR"
+},
+{
+"team": "TOR",
+"player": "RJ Barrett",
+"status": "Out",
+"reason": "Injury/Illness - Right Hamstring Strain",
+"matchup": "DEN@TOR"
+},
+{
+"team": "TOR",
+"player": "Nate Bittle",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "DEN@TOR"
+},
+{
+"team": "TOR",
+"player": "Kawhi Leonard",
+"status": "Out",
+"reason": "Injury/Illness - Left Knee Injury Management",
+"matchup": "DEN@TOR"
+},
+{
+"team": "TOR",
+"player": "Kevin McCullar Jr.",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "DEN@TOR"
+},
+{
+"team": "TOR",
+"player": "Collin Murray- Boyles",
+"status": "Questionable",
+"reason": "Injury/Illness - Left Knee Contusion / Bone Bruise",
+"matchup": "DEN@TOR"
+},
+{
+"team": "TOR",
+"player": "Immanuel Quickley",
+"status": "Questionable",
+"reason": "Injury/Illness - Right Foot Inflammation / Soreness",
+"matchup": "DEN@TOR"
+},
+{
+"team": "TOR",
+"player": "Ja'Kobe Walter",
+"status": "Questionable",
+"reason": "Injury/Illness - Right Quadriceps Contusion",
+"matchup": "DEN@TOR"
+},
+{
+"team": "DET",
+"player": "Cade Cunningham",
+"status": "Out",
+"reason": "Injury/Illness - Right Knee Tendinopathy",
+"matchup": "ORL@DET"
+},
+{
+"team": "DET",
+"player": "Jalen Duren",
+"status": "Out",
+"reason": "Injury/Illness - Right Hamstring Strain",
+"matchup": "ORL@DET"
+},
+{
+"team": "DET",
+"player": "Ebuka Okorie",
+"status": "Out",
+"reason": "Injury/Illness - Left Oblique Strain",
+"matchup": "ORL@DET"
+},
+{
+"team": "DET",
+"player": "Ugonna Onyenso",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "ORL@DET"
+},
+{
+"team": "DET",
+"player": "Taurean Prince",
+"status": "Out",
+"reason": "Injury/Illness - Right Knee Arthroscopy",
+"matchup": "ORL@DET"
+},
+{
+"team": "DET",
+"player": "Duncan Robinson",
+"status": "Doubtful",
+"reason": "Injury/Illness - Left Quadriceps Strain",
+"matchup": "ORL@DET"
 }
 ]
 }
