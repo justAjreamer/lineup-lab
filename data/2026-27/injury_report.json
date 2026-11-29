@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_12_45PM.pdf",
-"report_time": "2026-11-29 12:45:00",
-"fetched_at": "2026-11-29T17:53:06.816479+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_04_00PM.pdf",
+"report_time": "2026-11-29 16:00:00",
+"fetched_at": "2026-11-29T21:16:26.587431+00:00",
 "rows": [
 {
 "team": "MIA",
@@ -41,7 +41,7 @@
 {
 "team": "CLE",
 "player": "Zack Austin",
-"status": "Questionable",
+"status": "Available",
 "reason": "G League - Two- Way",
 "matchup": "MIA@CLE"
 },
@@ -62,7 +62,7 @@
 {
 "team": "CLE",
 "player": "Norchad Omier",
-"status": "Questionable",
+"status": "Out",
 "reason": "G League - Two- Way",
 "matchup": "MIA@CLE"
 },
@@ -97,14 +97,28 @@
 {
 "team": "BOS",
 "player": "Mitchell Robinson",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Illness",
 "matchup": "BOS@SAS"
 },
 {
 "team": "BOS",
 "player": "Amari Williams",
-"status": "Questionable",
+"status": "Available",
+"reason": "G League - Two- Way",
+"matchup": "BOS@SAS"
+},
+{
+"team": "SAS",
+"player": "Maliq Brown",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "BOS@SAS"
+},
+{
+"team": "SAS",
+"player": "Ja'Kobi Gillespie",
+"status": "Out",
 "reason": "G League - Two- Way",
 "matchup": "BOS@SAS"
 },
@@ -118,8 +132,15 @@
 {
 "team": "SAS",
 "player": "Keldon Johnson",
-"status": "Questionable",
-"reason": "Injury/Illness - Left Knee Soreness",
+"status": "Available",
+"reason": "-",
+"matchup": "BOS@SAS"
+},
+{
+"team": "SAS",
+"player": "David Jones Garcia",
+"status": "Out",
+"reason": "G League - Two- Way",
 "matchup": "BOS@SAS"
 },
 {
@@ -195,9 +216,23 @@
 {
 "team": "MEM",
 "player": "Isaiah Stewart",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Right Hip Soreness",
 "matchup": "LAL@MEM"
+},
+{
+"team": "PHX",
+"player": "Duop Reath",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "PHX@UTA"
+},
+{
+"team": "PHX",
+"player": "Drew Timme",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "PHX@UTA"
 },
 {
 "team": "PHX",
@@ -216,7 +251,7 @@
 {
 "team": "UTA",
 "player": "Mo Bamba",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Illness",
 "matchup": "PHX@UTA"
 },
@@ -251,7 +286,7 @@
 {
 "team": "UTA",
 "player": "Svi Mykhailiuk",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Left Calf Strain",
 "matchup": "PHX@UTA"
 },
@@ -307,14 +342,14 @@
 {
 "team": "NYK",
 "player": "OG Anunoby",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Left Left Calf Strain",
 "matchup": "ATL@NYK"
 },
 {
 "team": "NYK",
 "player": "Jordan Clarkson",
-"status": "Probable",
+"status": "Available",
 "reason": "Injury/Illness - Right Plantar Fasciitis",
 "matchup": "ATL@NYK"
 },
@@ -328,14 +363,14 @@
 {
 "team": "NYK",
 "player": "Josh Hart",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Left Calf Tightness",
 "matchup": "ATL@NYK"
 },
 {
 "team": "NYK",
 "player": "Miles McBride",
-"status": "Probable",
+"status": "Available",
 "reason": "Injury/Illness - Left Athletic Pubalgia",
 "matchup": "ATL@NYK"
 },
@@ -445,6 +480,13 @@
 "matchup": "NOP@POR"
 },
 {
+"team": "NOP",
+"player": "Zion Williamson",
+"status": "Questionable",
+"reason": "Injury/Illness - Left Thigh Contusion Injury Management",
+"matchup": "NOP@POR"
+},
+{
 "team": "POR",
 "player": "Vit Krejci",
 "status": "Out",
@@ -483,7 +525,7 @@
 "team": "POR",
 "player": "Chris Youngblood",
 "status": "Out",
-"reason": "Injury/Illness - Right Heel Contusion /",
+"reason": "Injury/Illness - Right Heel Contusion / Bone Bruise",
 "matchup": "NOP@POR"
 },
 {
@@ -608,7 +650,7 @@
 {
 "team": "LAC",
 "player": "Yanic Konan Niederhauser",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Right Toe Soreness",
 "matchup": "LAC@GSW"
 },
@@ -699,7 +741,7 @@
 {
 "team": "SAC",
 "player": "Zach LaVine",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Right Knee Soreness",
 "matchup": "MIN@SAC"
 },
