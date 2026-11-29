@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_04_00PM.pdf",
-"report_time": "2026-11-29 16:00:00",
-"fetched_at": "2026-11-29T21:16:26.587431+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_05_00PM.pdf",
+"report_time": "2026-11-29 17:00:00",
+"fetched_at": "2026-11-29T22:15:06.364157+00:00",
 "rows": [
 {
 "team": "MIA",
@@ -293,7 +293,7 @@
 {
 "team": "ATL",
 "player": "Rafael Castro",
-"status": "Doubtful",
+"status": "Out",
 "reason": "G League - Two- Way",
 "matchup": "ATL@NYK"
 },
@@ -335,7 +335,7 @@
 {
 "team": "ATL",
 "player": "Jalen Wilson",
-"status": "Doubtful",
+"status": "Out",
 "reason": "G League - Two- Way",
 "matchup": "ATL@NYK"
 },
@@ -426,21 +426,21 @@
 {
 "team": "TOR",
 "player": "Collin Murray- Boyles",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Left Knee Contusion / Bone Bruise",
 "matchup": "DEN@TOR"
 },
 {
 "team": "TOR",
 "player": "Immanuel Quickley",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Right Foot Inflammation / Soreness",
 "matchup": "DEN@TOR"
 },
 {
 "team": "TOR",
 "player": "Ja'Kobe Walter",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Right Quadriceps Contusion",
 "matchup": "DEN@TOR"
 },
@@ -482,7 +482,7 @@
 {
 "team": "NOP",
 "player": "Zion Williamson",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Left Thigh Contusion Injury Management",
 "matchup": "NOP@POR"
 },
@@ -503,7 +503,7 @@
 {
 "team": "POR",
 "player": "Ja Morant",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Left Hamstring Strain",
 "matchup": "NOP@POR"
 },
@@ -512,6 +512,13 @@
 "player": "Shaedon Sharpe",
 "status": "Out",
 "reason": "Injury/Illness - Right Meniscus Surgery",
+"matchup": "NOP@POR"
+},
+{
+"team": "POR",
+"player": "Robert Williams III",
+"status": "Questionable",
+"reason": "Injury/Illness - Illness",
 "matchup": "NOP@POR"
 },
 {
@@ -538,7 +545,7 @@
 {
 "team": "ORL",
 "player": "Anthony Black",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Back soreness",
 "matchup": "ORL@DET"
 },
@@ -772,6 +779,104 @@
 "status": "Out",
 "reason": "Injury/Illness - Right Achilles Tendon Repair / Surgery",
 "matchup": "MIN@SAC"
+},
+{
+"team": "CHA",
+"player": "Michael Ajayi",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "WAS@CHA"
+},
+{
+"team": "CHA",
+"player": "Kylan Boswell",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "WAS@CHA"
+},
+{
+"team": "CHA",
+"player": "PJ Hall",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "WAS@CHA"
+},
+{
+"team": "CHA",
+"player": "Kon Knueppel",
+"status": "Out",
+"reason": "Injury/Illness - Left Hamstring Strain",
+"matchup": "WAS@CHA"
+},
+{
+"team": "CHA",
+"player": "Dennis Schroder",
+"status": "Out",
+"reason": "Injury/Illness - Left Hamstring Strain",
+"matchup": "WAS@CHA"
+},
+{
+"team": "OKC",
+"player": "Chet Holmgren",
+"status": "Out",
+"reason": "Injury/Illness - Right Knee/ Injury Recovery",
+"matchup": "OKC@BKN"
+},
+{
+"team": "OKC",
+"player": "Aday Mara",
+"status": "Out",
+"reason": "Injury/Illness - Right Shin Contusion",
+"matchup": "OKC@BKN"
+},
+{
+"team": "OKC",
+"player": "Thomas Sorber",
+"status": "Out",
+"reason": "Injury/Illness - Right Knee Surgery",
+"matchup": "OKC@BKN"
+},
+{
+"team": "OKC",
+"player": "Nikola Topic",
+"status": "Out",
+"reason": "Injury/Illness - Left Hip Strain",
+"matchup": "OKC@BKN"
+},
+{
+"team": "OKC",
+"player": "Cason Wallace",
+"status": "Out",
+"reason": "Injury/Illness - Left Shoulder Surgery",
+"matchup": "OKC@BKN"
+},
+{
+"team": "OKC",
+"player": "Jalen Williams",
+"status": "Out",
+"reason": "Injury/Illness - Left Ankle Surgery",
+"matchup": "OKC@BKN"
+},
+{
+"team": "OKC",
+"player": "Jaylin Williams",
+"status": "Out",
+"reason": "Injury/Illness - Low Back Spasms",
+"matchup": "OKC@BKN"
+},
+{
+"team": "BKN",
+"player": "Nolan Traore",
+"status": "Out",
+"reason": "Injury/Illness - Right Hamstring Strain",
+"matchup": "OKC@BKN"
+},
+{
+"team": "BKN",
+"player": "Moritz Wagner",
+"status": "Out",
+"reason": "Injury/Illness - Left Knee Injury Management",
+"matchup": "OKC@BKN"
 }
 ]
 }
