@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_05_00PM.pdf",
-"report_time": "2026-11-29 17:00:00",
-"fetched_at": "2026-11-29T22:15:06.364157+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_09_00PM.pdf",
+"report_time": "2026-11-29 21:00:00",
+"fetched_at": "2026-11-30T02:10:12.715451+00:00",
 "rows": [
 {
 "team": "MIA",
@@ -517,7 +517,7 @@
 {
 "team": "POR",
 "player": "Robert Williams III",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Illness",
 "matchup": "NOP@POR"
 },
@@ -692,7 +692,7 @@
 {
 "team": "GSW",
 "player": "Gui Santos",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Left Knee Soreness",
 "matchup": "LAC@GSW"
 },
@@ -734,7 +734,7 @@
 {
 "team": "MIN",
 "player": "Rudy Gobert",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Right Foot Inflammation / Soreness",
 "matchup": "MIN@SAC"
 },
@@ -781,6 +781,41 @@
 "matchup": "MIN@SAC"
 },
 {
+"team": "WAS",
+"player": "Reece Beekman",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "WAS@CHA"
+},
+{
+"team": "WAS",
+"player": "Justin Champagnie",
+"status": "Out",
+"reason": "Injury/Illness - Right Foot Surgery",
+"matchup": "WAS@CHA"
+},
+{
+"team": "WAS",
+"player": "Felix Okpara",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "WAS@CHA"
+},
+{
+"team": "WAS",
+"player": "Tristan Vukcevic",
+"status": "Out",
+"reason": "Injury/Illness - Left Hip Impingement",
+"matchup": "WAS@CHA"
+},
+{
+"team": "WAS",
+"player": "Jamir Watkins",
+"status": "Out",
+"reason": "Injury/Illness - Left ACL Repair / Surgery",
+"matchup": "WAS@CHA"
+},
+{
 "team": "CHA",
 "player": "Michael Ajayi",
 "status": "Out",
@@ -814,6 +849,27 @@
 "status": "Out",
 "reason": "Injury/Illness - Left Hamstring Strain",
 "matchup": "WAS@CHA"
+},
+{
+"team": "HOU",
+"player": "Steven Adams",
+"status": "Out",
+"reason": "Injury/Illness - Right Patellofemoral Pain",
+"matchup": "LAL@HOU"
+},
+{
+"team": "HOU",
+"player": "Quadir Copeland",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "LAL@HOU"
+},
+{
+"team": "HOU",
+"player": "Julian Phillips",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "LAL@HOU"
 },
 {
 "team": "OKC",
@@ -877,6 +933,55 @@
 "status": "Out",
 "reason": "Injury/Illness - Left Knee Injury Management",
 "matchup": "OKC@BKN"
+},
+{
+"team": "DAL",
+"player": "Tarik Biberovic",
+"status": "Out",
+"reason": "Injury/Illness - Right Heel Bursitis",
+"matchup": "BOS@DAL"
+},
+{
+"team": "DAL",
+"player": "Sergio de Larrea",
+"status": "Out",
+"reason": "Injury/Illness - Right Knee Sprain",
+"matchup": "BOS@DAL"
+},
+{
+"team": "DAL",
+"player": "Daniel Gafford",
+"status": "Questionable",
+"reason": "Injury/Illness - Right Shoulder Stinger",
+"matchup": "BOS@DAL"
+},
+{
+"team": "DAL",
+"player": "Tobi Lawal",
+"status": "Out",
+"reason": "Injury/Illness - Right Groin Strain",
+"matchup": "BOS@DAL"
+},
+{
+"team": "DAL",
+"player": "Dereck Lively II",
+"status": "Out",
+"reason": "Injury/Illness - Right Foot Surgery",
+"matchup": "BOS@DAL"
+},
+{
+"team": "DAL",
+"player": "Caleb Martin",
+"status": "Doubtful",
+"reason": "Injury/Illness - Left Ankle Sprain",
+"matchup": "BOS@DAL"
+},
+{
+"team": "MIL",
+"player": "Myles Turner",
+"status": "Out",
+"reason": "Injury/Illness - Right Knee Sprain",
+"matchup": "SAS@MIL"
 }
 ]
 }
