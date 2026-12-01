@@ -1,26 +1,26 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_30PM.pdf",
-"report_time": "2026-11-30 17:30:00",
-"fetched_at": "2026-11-30T22:37:37.982388+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_10_45PM.pdf",
+"report_time": "2026-11-30 22:45:00",
+"fetched_at": "2026-12-01T03:49:30.281632+00:00",
 "rows": [
 {
 "team": "DEN",
 "player": "Christian Braun",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Illness",
 "matchup": "DEN@DET"
 },
 {
 "team": "DEN",
 "player": "DeMar DeRozan",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Low Back Spasms",
 "matchup": "DEN@DET"
 },
 {
 "team": "DEN",
 "player": "Aaron Gordon",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Left Knee Injury Management",
 "matchup": "DEN@DET"
 },
@@ -34,7 +34,7 @@
 {
 "team": "DEN",
 "player": "Jamal Murray",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Left Knee Injury Management",
 "matchup": "DEN@DET"
 },
@@ -55,7 +55,7 @@
 {
 "team": "DET",
 "player": "Kevin Huerter",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Left Calf Contusion",
 "matchup": "DEN@DET"
 },
@@ -83,14 +83,14 @@
 {
 "team": "DET",
 "player": "Paul Reed",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Right Wrist Sprain",
 "matchup": "DEN@DET"
 },
 {
 "team": "DET",
 "player": "Duncan Robinson",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Left Quadriceps Strain",
 "matchup": "DEN@DET"
 },
@@ -293,7 +293,7 @@
 {
 "team": "BOS",
 "player": "Mitchell Robinson",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Illness",
 "matchup": "BOS@DAL"
 },
@@ -314,7 +314,7 @@
 {
 "team": "DAL",
 "player": "Daniel Gafford",
-"status": "Probable",
+"status": "Available",
 "reason": "Injury/Illness - Right Shoulder Stinger",
 "matchup": "BOS@DAL"
 },
@@ -335,7 +335,7 @@
 {
 "team": "DAL",
 "player": "Caleb Martin",
-"status": "Doubtful",
+"status": "Out",
 "reason": "Injury/Illness - Left Ankle Sprain",
 "matchup": "BOS@DAL"
 },
@@ -356,8 +356,8 @@
 {
 "team": "SAS",
 "player": "Keldon Johnson",
-"status": "Questionable",
-"reason": "Injury/Illness - Left Knee Soreness",
+"status": "Available",
+"reason": "-",
 "matchup": "SAS@MIL"
 },
 {
@@ -384,7 +384,7 @@
 {
 "team": "MIL",
 "player": "Jaime Jaquez Jr.",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Right Ankle Impingement",
 "matchup": "SAS@MIL"
 },
@@ -433,7 +433,7 @@
 {
 "team": "NOP",
 "player": "Bennedict Mathurin",
-"status": "Probable",
+"status": "Available",
 "reason": "Injury/Illness - Left Plantar Fasciitis",
 "matchup": "NOP@SAC"
 },
@@ -461,7 +461,7 @@
 {
 "team": "NOP",
 "player": "Jaron Pierre Jr.",
-"status": "Probable",
+"status": "Available",
 "reason": "G League - Two- Way",
 "matchup": "NOP@SAC"
 },
@@ -754,6 +754,13 @@
 },
 {
 "team": "NYK",
+"player": "Jordan Clarkson",
+"status": "Questionable",
+"reason": "Injury/Illness - Right Plantar Fasciitis",
+"matchup": "NYK@CHI"
+},
+{
+"team": "NYK",
 "player": "Andre Drummond",
 "status": "Out",
 "reason": "Injury/Illness - Concussion",
@@ -830,6 +837,90 @@
 "matchup": "TOR@HOU"
 },
 {
+"team": "LAC",
+"player": "Bradley Beal",
+"status": "Out",
+"reason": "Injury/Illness - Right Knee Injury Management",
+"matchup": "LAC@PHX"
+},
+{
+"team": "LAC",
+"player": "Cam Christie",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "LAC@PHX"
+},
+{
+"team": "LAC",
+"player": "Nick Martinelli",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "LAC@PHX"
+},
+{
+"team": "LAC",
+"player": "Jordan Miller",
+"status": "Out",
+"reason": "Injury/Illness - Left Rotator Cuff Surgery",
+"matchup": "LAC@PHX"
+},
+{
+"team": "LAC",
+"player": "Yanic Konan Niederhauser",
+"status": "Questionable",
+"reason": "Injury/Illness - Right Toe Soreness",
+"matchup": "LAC@PHX"
+},
+{
+"team": "PHX",
+"player": "Mark Williams",
+"status": "Out",
+"reason": "Injury/Illness - Left Shoulder Surgery",
+"matchup": "LAC@PHX"
+},
+{
+"team": "UTA",
+"player": "Jonas Aidoo",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "UTA@GSW"
+},
+{
+"team": "UTA",
+"player": "Kobe Bufkin",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "UTA@GSW"
+},
+{
+"team": "UTA",
+"player": "Harrison Ingram",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "UTA@GSW"
+},
+{
+"team": "UTA",
+"player": "Jaren Jackson Jr.",
+"status": "Out",
+"reason": "Injury/Illness - Right MCL Tear",
+"matchup": "UTA@GSW"
+},
+{
+"team": "UTA",
+"player": "Lauri Markkanen",
+"status": "Out",
+"reason": "Injury/Illness - Right Hand Fracture",
+"matchup": "UTA@GSW"
+},
+{
+"team": "UTA",
+"player": "Svi Mykhailiuk",
+"status": "Out",
+"reason": "Injury/Illness - Left Calf Strain",
+"matchup": "UTA@GSW"
+},
+{
 "team": "GSW",
 "player": "Jimmy Butler III",
 "status": "Out",
@@ -877,6 +968,90 @@
 "status": "Questionable",
 "reason": "Injury/Illness - Left Knee Soreness",
 "matchup": "UTA@GSW"
+},
+{
+"team": "MIN",
+"player": "LaMelo Ball",
+"status": "Out",
+"reason": "Injury/Illness - Left Ankle Sprain",
+"matchup": "MIN@POR"
+},
+{
+"team": "MIN",
+"player": "Joan Beringer",
+"status": "Available",
+"reason": "Injury/Illness - Face Mask",
+"matchup": "MIN@POR"
+},
+{
+"team": "MIN",
+"player": "Jaylen Clark",
+"status": "Out",
+"reason": "Injury/Illness - Right Hamstring Strain",
+"matchup": "MIN@POR"
+},
+{
+"team": "MIN",
+"player": "Donte DiVincenzo",
+"status": "Out",
+"reason": "Injury/Illness - Right Achilles Tendon Repair / Surgery",
+"matchup": "MIN@POR"
+},
+{
+"team": "MIN",
+"player": "Anthony Edwards",
+"status": "Out",
+"reason": "Injury/Illness - Right Knee Arthroscopy",
+"matchup": "MIN@POR"
+},
+{
+"team": "POR",
+"player": "Deni Avdija",
+"status": "Questionable",
+"reason": "Injury/Illness - Right Quadriceps Contusion",
+"matchup": "MIN@POR"
+},
+{
+"team": "POR",
+"player": "Vit Krejci",
+"status": "Out",
+"reason": "Injury/Illness - Left Ankle Fracture",
+"matchup": "MIN@POR"
+},
+{
+"team": "POR",
+"player": "Damian Lillard",
+"status": "Out",
+"reason": "Injury/Illness - Right Calf Tightness / Soreness",
+"matchup": "MIN@POR"
+},
+{
+"team": "POR",
+"player": "Shaedon Sharpe",
+"status": "Out",
+"reason": "Injury/Illness - Right Meniscus Surgery",
+"matchup": "MIN@POR"
+},
+{
+"team": "POR",
+"player": "Robert Williams III",
+"status": "Questionable",
+"reason": "Injury/Illness - Gastrointestinal Illness",
+"matchup": "MIN@POR"
+},
+{
+"team": "POR",
+"player": "Hansen Yang",
+"status": "Out",
+"reason": "Injury/Illness - Left Ankle Sprain",
+"matchup": "MIN@POR"
+},
+{
+"team": "POR",
+"player": "Chris Youngblood",
+"status": "Questionable",
+"reason": "Injury/Illness - Right Heel Contusion / Bone Bruise",
+"matchup": "MIN@POR"
 }
 ]
 }
