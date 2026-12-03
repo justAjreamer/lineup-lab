@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_12_15PM.pdf",
-"report_time": "2026-12-03 12:15:00",
-"fetched_at": "2026-12-03T17:27:29.231089+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_03_30PM.pdf",
+"report_time": "2026-12-03 15:30:00",
+"fetched_at": "2026-12-03T20:42:11.644365+00:00",
 "rows": [
 {
 "team": "WAS",
@@ -104,8 +104,8 @@
 {
 "team": "CHI",
 "player": "Leonard Miller",
-"status": "Probable",
-"reason": "Injury/Illness - Right Hamstring Tightness / Soreness",
+"status": "Available",
+"reason": "-",
 "matchup": "CLE@CHI"
 },
 {
