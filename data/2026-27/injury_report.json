@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_03_30PM.pdf",
-"report_time": "2026-12-03 15:30:00",
-"fetched_at": "2026-12-03T20:42:11.644365+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_04_00PM.pdf",
+"report_time": "2026-12-03 16:00:00",
+"fetched_at": "2026-12-03T21:04:57.805137+00:00",
 "rows": [
 {
 "team": "WAS",
@@ -202,7 +202,7 @@
 {
 "team": "POR",
 "player": "Robert Williams III",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Gastrointestinal Illness",
 "matchup": "UTA@POR"
 },
@@ -216,7 +216,7 @@
 {
 "team": "POR",
 "player": "Chris Youngblood",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Right Heel Contusion / Bone Bruise",
 "matchup": "UTA@POR"
 }
