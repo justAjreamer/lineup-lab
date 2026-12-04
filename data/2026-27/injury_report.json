@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_04_15PM.pdf",
-"report_time": "2026-12-04 16:15:00",
-"fetched_at": "2026-12-04T21:28:30.447668+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_05_30PM.pdf",
+"report_time": "2026-12-04 17:30:00",
+"fetched_at": "2026-12-04T22:42:05.121946+00:00",
 "rows": [
 {
 "team": "PHI",
@@ -121,6 +121,48 @@
 "status": "Doubtful",
 "reason": "Injury/Illness - Left Tibialis Posterior Tendinopathy",
 "matchup": "SAS@DAL"
+},
+{
+"team": "DET",
+"player": "Cade Cunningham",
+"status": "Out",
+"reason": "Injury/Illness - Right Knee Tendinopathy",
+"matchup": "BOS@DET"
+},
+{
+"team": "DET",
+"player": "Jalen Duren",
+"status": "Out",
+"reason": "Injury/Illness - Right Hamstring Strain, Left Ankle Sprain",
+"matchup": "BOS@DET"
+},
+{
+"team": "DET",
+"player": "Isaac Jones",
+"status": "Questionable",
+"reason": "G League - Two- Way",
+"matchup": "BOS@DET"
+},
+{
+"team": "DET",
+"player": "Ebuka Okorie",
+"status": "Questionable",
+"reason": "Injury/Illness - Left Oblique Strain",
+"matchup": "BOS@DET"
+},
+{
+"team": "DET",
+"player": "Ugonna Onyenso",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "BOS@DET"
+},
+{
+"team": "DET",
+"player": "Taurean Prince",
+"status": "Out",
+"reason": "Injury/Illness - Right Knee Arthroscopy",
+"matchup": "BOS@DET"
 }
 ]
 }
