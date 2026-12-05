@@ -1,127 +1,8 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_09_45PM.pdf",
-"report_time": "2026-12-04 21:45:00",
-"fetched_at": "2026-12-05T02:58:19.354180+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_01_00PM.pdf",
+"report_time": "2026-12-05 13:00:00",
+"fetched_at": "2026-12-05T18:00:27.728751+00:00",
 "rows": [
-{
-"team": "PHI",
-"player": "Jaylen Brown",
-"status": "Out",
-"reason": "Injury/Illness - Left Hamstring Injury Management",
-"matchup": "PHI@ATL"
-},
-{
-"team": "PHI",
-"player": "Ariel Hukporti",
-"status": "Out",
-"reason": "Injury/Illness - Right Achilles Tendon Rupture / Tear",
-"matchup": "PHI@ATL"
-},
-{
-"team": "PHI",
-"player": "Dean Wade",
-"status": "Out",
-"reason": "Injury/Illness - Left Hamstring Injury Management",
-"matchup": "PHI@ATL"
-},
-{
-"team": "ATL",
-"player": "Rafael Castro",
-"status": "Out",
-"reason": "G League - Two- Way",
-"matchup": "PHI@ATL"
-},
-{
-"team": "ATL",
-"player": "Mouhamed Gueye",
-"status": "Out",
-"reason": "Injury/Illness - Left Foot Fracture",
-"matchup": "PHI@ATL"
-},
-{
-"team": "ATL",
-"player": "CJ McCollum",
-"status": "Out",
-"reason": "Injury/Illness - Left Calf Strain",
-"matchup": "PHI@ATL"
-},
-{
-"team": "ATL",
-"player": "Asa Newell",
-"status": "Out",
-"reason": "Injury/Illness - Left Great Toe Surgery",
-"matchup": "PHI@ATL"
-},
-{
-"team": "ATL",
-"player": "Henri Veesaar",
-"status": "Out",
-"reason": "Injury/Illness - Right ACL Repair / Surgery",
-"matchup": "PHI@ATL"
-},
-{
-"team": "ATL",
-"player": "Jalen Wilson",
-"status": "Out",
-"reason": "G League - Two- Way",
-"matchup": "PHI@ATL"
-},
-{
-"team": "SAS",
-"player": "Tobias Harris",
-"status": "Out",
-"reason": "Injury/Illness - Left Calf Strain",
-"matchup": "SAS@DAL"
-},
-{
-"team": "SAS",
-"player": "Jayden Quaintance",
-"status": "Out",
-"reason": "Injury/Illness - Right Knee Surgery",
-"matchup": "SAS@DAL"
-},
-{
-"team": "DAL",
-"player": "Tarik Biberovic",
-"status": "Out",
-"reason": "Injury/Illness - Right Heel Bursitis",
-"matchup": "SAS@DAL"
-},
-{
-"team": "DAL",
-"player": "Sergio de Larrea",
-"status": "Out",
-"reason": "Injury/Illness - Right Knee Sprain",
-"matchup": "SAS@DAL"
-},
-{
-"team": "DAL",
-"player": "Tobi Lawal",
-"status": "Available",
-"reason": "Injury/Illness - Right Groin Strain",
-"matchup": "SAS@DAL"
-},
-{
-"team": "DAL",
-"player": "Dereck Lively II",
-"status": "Out",
-"reason": "Injury/Illness - Right Foot Surgery",
-"matchup": "SAS@DAL"
-},
-{
-"team": "DAL",
-"player": "Caleb Martin",
-"status": "Out",
-"reason": "Injury/Illness - Left Ankle Sprain",
-"matchup": "SAS@DAL"
-},
-{
-"team": "DAL",
-"player": "Marcus Sasser",
-"status": "Out",
-"reason": "Injury/Illness - Left Tibialis Posterior Tendinopathy",
-"matchup": "SAS@DAL"
-},
 {
 "team": "DET",
 "player": "Cade Cunningham",
@@ -139,14 +20,14 @@
 {
 "team": "DET",
 "player": "Isaac Jones",
-"status": "Questionable",
-"reason": "G League - Two- Way",
+"status": "Out",
+"reason": "Coach's Decision",
 "matchup": "BOS@DET"
 },
 {
 "team": "DET",
 "player": "Ebuka Okorie",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Left Oblique Strain",
 "matchup": "BOS@DET"
 },
@@ -210,7 +91,7 @@
 "team": "POR",
 "player": "Jrue Holiday",
 "status": "Questionable",
-"reason": "Injury/Illness - Left Shoulder",
+"reason": "Injury/Illness - Left Shoulder Inflammation / Soreness",
 "matchup": "MEM@POR"
 },
 {
@@ -247,6 +128,48 @@
 "status": "Out",
 "reason": "Injury/Illness - Left Ankle Sprain",
 "matchup": "MEM@POR"
+},
+{
+"team": "ORL",
+"player": "Paolo Banchero",
+"status": "Out",
+"reason": "Injury/Illness - Right High Ankle Spain",
+"matchup": "ORL@CLE"
+},
+{
+"team": "ORL",
+"player": "Colin Castleton",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "ORL@CLE"
+},
+{
+"team": "ORL",
+"player": "Jonathan Isaac",
+"status": "Out",
+"reason": "Injury/Illness - Left Knee Injury Management",
+"matchup": "ORL@CLE"
+},
+{
+"team": "ORL",
+"player": "Alex Morales",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "ORL@CLE"
+},
+{
+"team": "ORL",
+"player": "Izaiyah Nelson",
+"status": "Out",
+"reason": "Injury/Illness - Left Ankle Injury Recovery",
+"matchup": "ORL@CLE"
+},
+{
+"team": "ORL",
+"player": "Noah Penda",
+"status": "Out",
+"reason": "Injury/Illness - Right Partially Torn Hamstring",
+"matchup": "ORL@CLE"
 }
 ]
 }
