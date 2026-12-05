@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_01_00PM.pdf",
-"report_time": "2026-12-05 13:00:00",
-"fetched_at": "2026-12-05T18:00:27.728751+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_04_00PM.pdf",
+"report_time": "2026-12-05 16:00:00",
+"fetched_at": "2026-12-05T21:16:47.983624+00:00",
 "rows": [
 {
 "team": "DET",
@@ -90,7 +90,7 @@
 {
 "team": "POR",
 "player": "Jrue Holiday",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Left Shoulder Inflammation / Soreness",
 "matchup": "MEM@POR"
 },
@@ -118,7 +118,7 @@
 {
 "team": "POR",
 "player": "Robert Williams III",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Gastrointestinal Illness",
 "matchup": "MEM@POR"
 },
