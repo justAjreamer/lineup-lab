@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_04_00PM.pdf",
-"report_time": "2026-12-06 16:00:00",
-"fetched_at": "2026-12-06T21:16:05.010854+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_05_15PM.pdf",
+"report_time": "2026-12-06 17:15:00",
+"fetched_at": "2026-12-06T22:27:50.056443+00:00",
 "rows": [
 {
 "team": "PHX",
@@ -188,7 +188,7 @@
 {
 "team": "CLE",
 "player": "Jarrett Allen",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Right Oblique Strain",
 "matchup": "ORL@CLE"
 },
@@ -209,7 +209,7 @@
 {
 "team": "CLE",
 "player": "Meleek Thomas",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Illness",
 "matchup": "ORL@CLE"
 },
@@ -265,7 +265,7 @@
 {
 "team": "NYK",
 "player": "OG Anunoby",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Right Hamstring Tightness",
 "matchup": "WAS@NYK"
 },
@@ -522,6 +522,97 @@
 "matchup": "MIA@IND"
 },
 {
+"team": "IND",
+"player": "Johnny Furphy",
+"status": "Out",
+"reason": "Return to Competition Reconditioning",
+"matchup": "MIA@IND"
+},
+{
+"team": "IND",
+"player": "Quenton Jackson",
+"status": "Out",
+"reason": "Injury/Illness - Left 5th Metatarsal Fracture (Jones Fracture)",
+"matchup": "MIA@IND"
+},
+{
+"team": "IND",
+"player": "Ben Sheppard",
+"status": "Out",
+"reason": "Injury/Illness - Left Meniscus Surgery",
+"matchup": "MIA@IND"
+},
+{
+"team": "CHA",
+"player": "Michael Ajayi",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "CHA@TOR"
+},
+{
+"team": "CHA",
+"player": "Kylan Boswell",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "CHA@TOR"
+},
+{
+"team": "CHA",
+"player": "PJ Hall",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "CHA@TOR"
+},
+{
+"team": "CHA",
+"player": "Kon Knueppel",
+"status": "Out",
+"reason": "Injury/Illness - Left Hamstring Strain",
+"matchup": "CHA@TOR"
+},
+{
+"team": "CHA",
+"player": "Liam McNeeley",
+"status": "Out",
+"reason": "G League - On Assignment",
+"matchup": "CHA@TOR"
+},
+{
+"team": "CHA",
+"player": "Hannes Steinbach",
+"status": "Out",
+"reason": "G League - On Assignment",
+"matchup": "CHA@TOR"
+},
+{
+"team": "CHA",
+"player": "Coby White",
+"status": "Questionable",
+"reason": "Injury/Illness - Low Back Soreness",
+"matchup": "CHA@TOR"
+},
+{
+"team": "TOR",
+"player": "RJ Barrett",
+"status": "Questionable",
+"reason": "Return to Competition Reconditioning",
+"matchup": "CHA@TOR"
+},
+{
+"team": "TOR",
+"player": "Trayce Jackson- Davis",
+"status": "Out",
+"reason": "Injury/Illness - Left Ankle Sprain",
+"matchup": "CHA@TOR"
+},
+{
+"team": "TOR",
+"player": "Kawhi Leonard",
+"status": "Out",
+"reason": "Injury/Illness - Left Knee Injury Management",
+"matchup": "CHA@TOR"
+},
+{
 "team": "BKN",
 "player": "Egor Demin",
 "status": "Probable",
@@ -597,6 +688,48 @@
 "status": "Out",
 "reason": "Injury/Illness - Right Metacarpal Fracture",
 "matchup": "BKN@CHI"
+},
+{
+"team": "NOP",
+"player": "Malik Dia",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "GSW@NOP"
+},
+{
+"team": "NOP",
+"player": "AJ Johnson",
+"status": "Out",
+"reason": "G League - On Assignment",
+"matchup": "GSW@NOP"
+},
+{
+"team": "NOP",
+"player": "Bennedict Mathurin",
+"status": "Questionable",
+"reason": "Injury/Illness - Left Plantar Fasciitis",
+"matchup": "GSW@NOP"
+},
+{
+"team": "NOP",
+"player": "Karlo Matkovic",
+"status": "Probable",
+"reason": "Injury/Illness - Left Achilles Soreness",
+"matchup": "GSW@NOP"
+},
+{
+"team": "NOP",
+"player": "Jaron Pierre Jr.",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "GSW@NOP"
+},
+{
+"team": "NOP",
+"player": "Julian Reese",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "GSW@NOP"
 }
 ]
 }
