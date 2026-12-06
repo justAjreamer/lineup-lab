@@ -1,134 +1,8 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_09_30PM.pdf",
-"report_time": "2026-12-05 21:30:00",
-"fetched_at": "2026-12-06T02:31:05.009740+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_12_45PM.pdf",
+"report_time": "2026-12-06 12:45:00",
+"fetched_at": "2026-12-06T17:53:15.929411+00:00",
 "rows": [
-{
-"team": "DET",
-"player": "Cade Cunningham",
-"status": "Out",
-"reason": "Injury/Illness - Right Knee Tendinopathy",
-"matchup": "BOS@DET"
-},
-{
-"team": "DET",
-"player": "Jalen Duren",
-"status": "Out",
-"reason": "Injury/Illness - Right Hamstring Strain, Left Ankle Sprain",
-"matchup": "BOS@DET"
-},
-{
-"team": "DET",
-"player": "Isaac Jones",
-"status": "Out",
-"reason": "Coach's Decision",
-"matchup": "BOS@DET"
-},
-{
-"team": "DET",
-"player": "Ebuka Okorie",
-"status": "Available",
-"reason": "Injury/Illness - Left Oblique Strain",
-"matchup": "BOS@DET"
-},
-{
-"team": "DET",
-"player": "Ugonna Onyenso",
-"status": "Out",
-"reason": "G League - Two- Way",
-"matchup": "BOS@DET"
-},
-{
-"team": "DET",
-"player": "Taurean Prince",
-"status": "Out",
-"reason": "Injury/Illness - Right Knee Arthroscopy",
-"matchup": "BOS@DET"
-},
-{
-"team": "MEM",
-"player": "Cameron Boozer",
-"status": "Out",
-"reason": "Injury/Illness - Right Medial Ankle Sprain",
-"matchup": "MEM@POR"
-},
-{
-"team": "MEM",
-"player": "Jerami Grant",
-"status": "Out",
-"reason": "Injury/Illness - Left Calf Strain",
-"matchup": "MEM@POR"
-},
-{
-"team": "MEM",
-"player": "GG Jackson",
-"status": "Out",
-"reason": "Injury/Illness - Left 5th Metatarsal Fracture",
-"matchup": "MEM@POR"
-},
-{
-"team": "MEM",
-"player": "Karim Lopez",
-"status": "Out",
-"reason": "G League - On Assignment",
-"matchup": "MEM@POR"
-},
-{
-"team": "MEM",
-"player": "Scotty Pippen Jr.",
-"status": "Out",
-"reason": "Injury/Illness - Lumbar Disc Herniation",
-"matchup": "MEM@POR"
-},
-{
-"team": "MEM",
-"player": "Richie Saunders",
-"status": "Out",
-"reason": "Injury/Illness - Right Knee Surgery",
-"matchup": "MEM@POR"
-},
-{
-"team": "POR",
-"player": "Jrue Holiday",
-"status": "Out",
-"reason": "Injury/Illness - Left Shoulder Inflammation / Soreness",
-"matchup": "MEM@POR"
-},
-{
-"team": "POR",
-"player": "Vit Krejci",
-"status": "Out",
-"reason": "Injury/Illness - Left Ankle Fracture",
-"matchup": "MEM@POR"
-},
-{
-"team": "POR",
-"player": "Damian Lillard",
-"status": "Out",
-"reason": "Injury/Illness - Right Calf Injury Management",
-"matchup": "MEM@POR"
-},
-{
-"team": "POR",
-"player": "Shaedon Sharpe",
-"status": "Out",
-"reason": "Injury/Illness - Right Meniscus Surgery",
-"matchup": "MEM@POR"
-},
-{
-"team": "POR",
-"player": "Robert Williams III",
-"status": "Available",
-"reason": "Injury/Illness - Gastrointestinal Illness",
-"matchup": "MEM@POR"
-},
-{
-"team": "POR",
-"player": "Hansen Yang",
-"status": "Out",
-"reason": "Injury/Illness - Left Ankle Sprain",
-"matchup": "MEM@POR"
-},
 {
 "team": "PHX",
 "player": "Dejounte Murray",
@@ -320,6 +194,13 @@
 },
 {
 "team": "CLE",
+"player": "Meleek Thomas",
+"status": "Questionable",
+"reason": "Injury/Illness - Illness",
+"matchup": "ORL@CLE"
+},
+{
+"team": "CLE",
 "player": "Nae'Qwan Tomlin",
 "status": "Out",
 "reason": "Injury/Illness - Low Back Stress Reaction",
@@ -328,7 +209,7 @@
 {
 "team": "WAS",
 "player": "Deandre Ayton",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Illness",
 "matchup": "WAS@NYK"
 },
@@ -445,6 +326,13 @@
 "matchup": "LAC@MIN"
 },
 {
+"team": "MIN",
+"player": "Jaden McDaniels",
+"status": "Questionable",
+"reason": "Injury/Illness - Illness",
+"matchup": "LAC@MIN"
+},
+{
 "team": "LAL",
 "player": "Cameron Carr",
 "status": "Out",
@@ -475,7 +363,7 @@
 {
 "team": "OKC",
 "player": "Nique Clifford",
-"status": "Probable",
+"status": "Available",
 "reason": "G League - On Assignment",
 "matchup": "LAL@OKC"
 },
@@ -498,6 +386,13 @@
 "player": "Thomas Sorber",
 "status": "Out",
 "reason": "Injury/Illness - Right Knee Surgery",
+"matchup": "LAL@OKC"
+},
+{
+"team": "OKC",
+"player": "Nikola Topic",
+"status": "Out",
+"reason": "G League - On Assignment",
 "matchup": "LAL@OKC"
 },
 {
