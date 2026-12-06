@@ -1,13 +1,27 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_12_45PM.pdf",
-"report_time": "2026-12-06 12:45:00",
-"fetched_at": "2026-12-06T17:53:15.929411+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_04_00PM.pdf",
+"report_time": "2026-12-06 16:00:00",
+"fetched_at": "2026-12-06T21:16:05.010854+00:00",
 "rows": [
 {
 "team": "PHX",
 "player": "Dejounte Murray",
-"status": "Questionable",
+"status": "Out",
 "reason": "Return to Competition Reconditioning",
+"matchup": "PHX@HOU"
+},
+{
+"team": "PHX",
+"player": "Pat Spencer",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "PHX@HOU"
+},
+{
+"team": "PHX",
+"player": "Drew Timme",
+"status": "Out",
+"reason": "G League - Two- Way",
 "matchup": "PHX@HOU"
 },
 {
@@ -27,14 +41,14 @@
 {
 "team": "HOU",
 "player": "Isaiah Crawford",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Left Knee Hyperextension",
 "matchup": "PHX@HOU"
 },
 {
 "team": "HOU",
 "player": "Tari Eason",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Illness",
 "matchup": "PHX@HOU"
 },
@@ -48,7 +62,7 @@
 {
 "team": "MIL",
 "player": "Kasparas Jakucionis",
-"status": "Probable",
+"status": "Available",
 "reason": "Injury/Illness - Left Ankle Tenosynovitis",
 "matchup": "MIL@UTA"
 },
@@ -478,6 +492,111 @@
 "status": "Out",
 "reason": "G League - Two- Way",
 "matchup": "SAC@DEN"
+},
+{
+"team": "MIA",
+"player": "Giannis Antetokounmpo",
+"status": "Questionable",
+"reason": "Injury/Illness - Left Toe Soreness",
+"matchup": "MIA@IND"
+},
+{
+"team": "MIA",
+"player": "Tre Donaldson",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "MIA@IND"
+},
+{
+"team": "MIA",
+"player": "Keshad Johnson",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "MIA@IND"
+},
+{
+"team": "MIA",
+"player": "Pelle Larsson",
+"status": "Questionable",
+"reason": "Injury/Illness - Right Ankle Sprain",
+"matchup": "MIA@IND"
+},
+{
+"team": "BKN",
+"player": "Egor Demin",
+"status": "Probable",
+"reason": "Injury/Illness - Back Stiffness",
+"matchup": "BKN@CHI"
+},
+{
+"team": "BKN",
+"player": "Joshua Jefferson",
+"status": "Out",
+"reason": "G League - On Assignment",
+"matchup": "BKN@CHI"
+},
+{
+"team": "BKN",
+"player": "Chaney Johnson",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "BKN@CHI"
+},
+{
+"team": "BKN",
+"player": "Drake Powell",
+"status": "Out",
+"reason": "G League - On Assignment",
+"matchup": "BKN@CHI"
+},
+{
+"team": "BKN",
+"player": "Ben Saraf",
+"status": "Out",
+"reason": "G League - On Assignment",
+"matchup": "BKN@CHI"
+},
+{
+"team": "BKN",
+"player": "Nolan Traore",
+"status": "Out",
+"reason": "Injury/Illness - Right Hamstring Strain",
+"matchup": "BKN@CHI"
+},
+{
+"team": "BKN",
+"player": "Moritz Wagner",
+"status": "Out",
+"reason": "Injury/Illness - Left Knee Injury Management",
+"matchup": "BKN@CHI"
+},
+{
+"team": "CHI",
+"player": "Tobe Awaka",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "BKN@CHI"
+},
+{
+"team": "CHI",
+"player": "Norman Powell",
+"status": "Doubtful",
+"reason": "Injury/Illness - Right Hamstring Strain",
+"matchup": "BKN@CHI"
+},
+{
+"team": "CHI",
+"player": "Jaylin Sellers",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "BKN@CHI"
+},
+{
+"team": "CHI",
+"player": "Caleb Wilson",
+"status": "Out",
+"reason": "Injury/Illness - Right Metacarpal Fracture",
+"matchup": "BKN@CHI"
 }
 ]
 }
