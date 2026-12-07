@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_05_15PM.pdf",
-"report_time": "2026-12-06 17:15:00",
-"fetched_at": "2026-12-06T22:27:50.056443+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_08_45PM.pdf",
+"report_time": "2026-12-06 20:45:00",
+"fetched_at": "2026-12-07T02:01:52.656377+00:00",
 "rows": [
 {
 "team": "PHX",
@@ -342,7 +342,7 @@
 {
 "team": "MIN",
 "player": "Jaden McDaniels",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Illness",
 "matchup": "LAC@MIN"
 },
@@ -370,7 +370,7 @@
 {
 "team": "OKC",
 "player": "Brooks Barnhizer",
-"status": "Probable",
+"status": "Available",
 "reason": "G League - Two- Way",
 "matchup": "LAL@OKC"
 },
@@ -384,7 +384,7 @@
 {
 "team": "OKC",
 "player": "Josh Dix",
-"status": "Probable",
+"status": "Out",
 "reason": "G League - Two- Way",
 "matchup": "LAL@OKC"
 },
@@ -688,6 +688,41 @@
 "status": "Out",
 "reason": "Injury/Illness - Right Metacarpal Fracture",
 "matchup": "BKN@CHI"
+},
+{
+"team": "GSW",
+"player": "Jimmy Butler III",
+"status": "Out",
+"reason": "Injury/Illness - Right ACL Repair / Surgery",
+"matchup": "GSW@NOP"
+},
+{
+"team": "GSW",
+"player": "Stephen Curry",
+"status": "Questionable",
+"reason": "Injury/Illness - Right Oblique Tear",
+"matchup": "GSW@NOP"
+},
+{
+"team": "GSW",
+"player": "Moses Moody",
+"status": "Out",
+"reason": "Injury/Illness - Left Patellar Tendon Repair / Surgery",
+"matchup": "GSW@NOP"
+},
+{
+"team": "GSW",
+"player": "Gary Payton II",
+"status": "Out",
+"reason": "Injury/Illness - Left Knee Effusion / Swelling",
+"matchup": "GSW@NOP"
+},
+{
+"team": "GSW",
+"player": "Kristaps Porzingis",
+"status": "Out",
+"reason": "Not With Team",
+"matchup": "GSW@NOP"
 },
 {
 "team": "NOP",
