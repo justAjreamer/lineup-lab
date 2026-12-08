@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_02_00AM.pdf",
-"report_time": "2026-12-08 02:00:00",
-"fetched_at": "2026-12-08T07:11:35.256144+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_04_15PM.pdf",
+"report_time": "2026-12-08 16:15:00",
+"fetched_at": "2026-12-08T21:23:17.797968+00:00",
 "rows": [
 {
 "team": "ATL",
@@ -47,6 +47,13 @@
 },
 {
 "team": "SAS",
+"player": "Luke Kornet",
+"status": "Out",
+"reason": "Personal Reasons",
+"matchup": "SAS@MEM"
+},
+{
+"team": "SAS",
 "player": "Jayden Quaintance",
 "status": "Out",
 "reason": "Injury/Illness - Right Knee Surgery",
@@ -83,8 +90,8 @@
 {
 "team": "MEM",
 "player": "Ty Jerome",
-"status": "Questionable",
-"reason": "Injury/Illness - Right Hamstring Soreness",
+"status": "Out",
+"reason": "Injury/Illness - Right Hamstring Strain",
 "matchup": "SAS@MEM"
 },
 {
@@ -98,7 +105,7 @@
 "team": "MEM",
 "player": "Scotty Pippen Jr.",
 "status": "Questionable",
-"reason": "Injury/Illness - Lumbar Disc Herniation",
+"reason": "Injury/Illness - Lumbar Disc",
 "matchup": "SAS@MEM"
 },
 {
