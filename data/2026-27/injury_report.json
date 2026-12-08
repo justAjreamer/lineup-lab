@@ -1,12 +1,12 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_05_45PM.pdf",
-"report_time": "2026-12-07 17:45:00",
-"fetched_at": "2026-12-07T22:53:35.758686+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_09_45PM.pdf",
+"report_time": "2026-12-07 21:45:00",
+"fetched_at": "2026-12-08T02:57:36.217738+00:00",
 "rows": [
 {
 "team": "MIA",
 "player": "Giannis Antetokounmpo",
-"status": "Doubtful",
+"status": "Out",
 "reason": "Injury/Illness - Left Toe Soreness",
 "matchup": "MIA@IND"
 },
@@ -97,14 +97,14 @@
 {
 "team": "CHA",
 "player": "Coby White",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Low Back Soreness",
 "matchup": "CHA@TOR"
 },
 {
 "team": "TOR",
 "player": "RJ Barrett",
-"status": "Doubtful",
+"status": "Out",
 "reason": "Return to Competition Reconditioning",
 "matchup": "CHA@TOR"
 },
@@ -187,6 +187,13 @@
 },
 {
 "team": "CHI",
+"player": "Josh Giddey",
+"status": "Out",
+"reason": "Injury/Illness - Right Hamstring Tightness / Soreness",
+"matchup": "BKN@CHI"
+},
+{
+"team": "CHI",
 "player": "Norman Powell",
 "status": "Out",
 "reason": "Injury/Illness - Right Hamstring Strain",
@@ -195,8 +202,8 @@
 {
 "team": "CHI",
 "player": "Jaylin Sellers",
-"status": "Out",
-"reason": "G League - Two- Way",
+"status": "Available",
+"reason": "-",
 "matchup": "BKN@CHI"
 },
 {
@@ -216,7 +223,7 @@
 {
 "team": "GSW",
 "player": "Stephen Curry",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Right Oblique Tear",
 "matchup": "GSW@NOP"
 },
@@ -317,6 +324,76 @@
 "status": "Out",
 "reason": "Injury/Illness - Right ACL Repair / Surgery",
 "matchup": "BOS@ATL"
+},
+{
+"team": "SAS",
+"player": "Tobias Harris",
+"status": "Out",
+"reason": "Injury/Illness - Left Calf Strain",
+"matchup": "SAS@MEM"
+},
+{
+"team": "SAS",
+"player": "Jayden Quaintance",
+"status": "Out",
+"reason": "Injury/Illness - Right Knee Surgery",
+"matchup": "SAS@MEM"
+},
+{
+"team": "MEM",
+"player": "Cameron Boozer",
+"status": "Out",
+"reason": "Injury/Illness - Right Medial Ankle",
+"matchup": "SAS@MEM"
+},
+{
+"team": "MEM",
+"player": "Cedric Coward",
+"status": "Questionable",
+"reason": "Injury/Illness - Right Calf Soreness",
+"matchup": "SAS@MEM"
+},
+{
+"team": "MEM",
+"player": "Jerami Grant",
+"status": "Questionable",
+"reason": "Injury/Illness - Left Calf Strain",
+"matchup": "SAS@MEM"
+},
+{
+"team": "MEM",
+"player": "GG Jackson",
+"status": "Out",
+"reason": "Injury/Illness - Left 5th Metatarsal Fracture",
+"matchup": "SAS@MEM"
+},
+{
+"team": "MEM",
+"player": "Ty Jerome",
+"status": "Questionable",
+"reason": "Injury/Illness - Right Hamstring Soreness",
+"matchup": "SAS@MEM"
+},
+{
+"team": "MEM",
+"player": "Karim Lopez",
+"status": "Out",
+"reason": "G League - On Assignment",
+"matchup": "SAS@MEM"
+},
+{
+"team": "MEM",
+"player": "Scotty Pippen Jr.",
+"status": "Questionable",
+"reason": "Injury/Illness - Lumbar Disc Herniation",
+"matchup": "SAS@MEM"
+},
+{
+"team": "MEM",
+"player": "Richie Saunders",
+"status": "Out",
+"reason": "Injury/Illness - Right Knee Surgery",
+"matchup": "SAS@MEM"
 }
 ]
 }
