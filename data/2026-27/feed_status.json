@@ -1,11 +1,12 @@
 {
- "fetched_at": "2026-12-09T04:59:57.550873+00:00",
+ "fetched_at": "2026-12-09T05:58:17.665450+00:00",
  "source": "ESPN + NBA injury report",
- "errors": [],
+ "errors": [
+  "official injury report: RuntimeError('https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_12_45AM.pdf parsed to 0 rows (format changed?)')"
+ ],
  "new_pbp": 1,
  "espn_injury_rows": 96,
- "official_injury_rows": 17,
  "new_games": 1,
- "ledger_games": 341,
+ "ledger_games": 342,
  "schedule_games": 1232
 }
