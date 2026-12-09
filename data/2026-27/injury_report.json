@@ -1,8 +1,15 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_04_15PM.pdf",
-"report_time": "2026-12-08 16:15:00",
-"fetched_at": "2026-12-08T21:23:17.797968+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_07_00PM.pdf",
+"report_time": "2026-12-08 19:00:00",
+"fetched_at": "2026-12-09T00:04:01.423026+00:00",
 "rows": [
+{
+"team": "ATL",
+"player": "Rafael Castro",
+"status": "Out",
+"reason": "Coach's Decision",
+"matchup": "BOS@ATL"
+},
 {
 "team": "ATL",
 "player": "Luguentz Dort",
@@ -105,7 +112,7 @@
 "team": "MEM",
 "player": "Scotty Pippen Jr.",
 "status": "Questionable",
-"reason": "Injury/Illness - Lumbar Disc",
+"reason": "Injury/Illness - Lumbar Disc Herniation",
 "matchup": "SAS@MEM"
 },
 {
