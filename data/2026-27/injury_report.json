@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_08_15PM.pdf",
-"report_time": "2026-12-08 20:15:00",
-"fetched_at": "2026-12-09T01:26:34.471136+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_11_45PM.pdf",
+"report_time": "2026-12-08 23:45:00",
+"fetched_at": "2026-12-09T04:59:57.550873+00:00",
 "rows": [
 {
 "team": "ATL",
@@ -76,14 +76,14 @@
 {
 "team": "MEM",
 "player": "Cedric Coward",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Right Calf Soreness",
 "matchup": "SAS@MEM"
 },
 {
 "team": "MEM",
 "player": "Jerami Grant",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Left Calf Strain",
 "matchup": "SAS@MEM"
 },
@@ -111,7 +111,7 @@
 {
 "team": "MEM",
 "player": "Scotty Pippen Jr.",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Lumbar Disc Herniation",
 "matchup": "SAS@MEM"
 },
