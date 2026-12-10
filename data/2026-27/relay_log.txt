@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-10T08:59:25.679921+00:00",
+ "fetched_at": "2026-12-10T09:51:39.643373+00:00",
  "source": "ESPN + NBA injury report",
  "errors": [],
  "new_pbp": 0,
@@ -9,4 +9,4 @@
  "ledger_games": 342,
  "schedule_games": 1232
 }
-exit=0 at 2026-12-10T08:59Z
+exit=0 at 2026-12-10T09:51Z
