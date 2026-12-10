@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_07_00PM.pdf",
-"report_time": "2026-12-09 19:00:00",
-"fetched_at": "2026-12-10T00:07:02.380657+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_11_00PM.pdf",
+"report_time": "2026-12-09 23:00:00",
+"fetched_at": "2026-12-10T04:07:07.502959+00:00",
 "rows": [
 {
 "team": "CHI",
@@ -564,6 +564,13 @@
 "matchup": "OKC@PHX"
 },
 {
+"team": "PHX",
+"player": "Mark Williams",
+"status": "Out",
+"reason": "Injury/Illness - Left Shoulder Surgery",
+"matchup": "OKC@PHX"
+},
+{
 "team": "DEN",
 "player": "DaRon Holmes II",
 "status": "Out",
@@ -618,6 +625,174 @@
 "status": "Out",
 "reason": "Not With Team",
 "matchup": "DEN@GSW"
+},
+{
+"team": "MIN",
+"player": "LaMelo Ball",
+"status": "Out",
+"reason": "Injury/Illness - Left Ankle Sprain",
+"matchup": "MIN@SAC"
+},
+{
+"team": "MIN",
+"player": "Joan Beringer",
+"status": "Questionable",
+"reason": "Injury/Illness - Left Knee Soreness",
+"matchup": "MIN@SAC"
+},
+{
+"team": "MIN",
+"player": "Jaylen Clark",
+"status": "Out",
+"reason": "Injury/Illness - Right Hamstring Strain",
+"matchup": "MIN@SAC"
+},
+{
+"team": "MIN",
+"player": "Donte DiVincenzo",
+"status": "Out",
+"reason": "Injury/Illness - Right Achilles Tendon Repair / Surgery",
+"matchup": "MIN@SAC"
+},
+{
+"team": "MIN",
+"player": "Anthony Edwards",
+"status": "Out",
+"reason": "Injury/Illness - Right Knee Arthroscopy",
+"matchup": "MIN@SAC"
+},
+{
+"team": "MIN",
+"player": "Terrence Shannon Jr",
+"status": "Questionable",
+"reason": "Injury/Illness - Left Knee Contusion / Bone Bruise",
+"matchup": "MIN@SAC"
+},
+{
+"team": "MIN",
+"player": "Rocco Zikarsky",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "MIN@SAC"
+},
+{
+"team": "SAC",
+"player": "Zach LaVine",
+"status": "Out",
+"reason": "Injury/Illness - Right Patellofemoral Pain Syndrome",
+"matchup": "MIN@SAC"
+},
+{
+"team": "SAC",
+"player": "Jonathan Mogbo",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "MIN@SAC"
+},
+{
+"team": "SAC",
+"player": "Sean Pedulla",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "MIN@SAC"
+},
+{
+"team": "SAC",
+"player": "Ben Simmons",
+"status": "Out",
+"reason": "Injury/Illness - Right Achilles Tendon Repair / Surgery",
+"matchup": "MIN@SAC"
+},
+{
+"team": "UTA",
+"player": "Jonas Aidoo",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "UTA@LAL"
+},
+{
+"team": "UTA",
+"player": "Kobe Bufkin",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "UTA@LAL"
+},
+{
+"team": "UTA",
+"player": "Josh Green",
+"status": "Out",
+"reason": "Injury/Illness - Right Ankle Sprain",
+"matchup": "UTA@LAL"
+},
+{
+"team": "UTA",
+"player": "Harrison Ingram",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "UTA@LAL"
+},
+{
+"team": "UTA",
+"player": "Jaren Jackson Jr.",
+"status": "Out",
+"reason": "Injury/Illness - Right MCL Tear",
+"matchup": "UTA@LAL"
+},
+{
+"team": "UTA",
+"player": "Lauri Markkanen",
+"status": "Questionable",
+"reason": "Injury/Illness - Right Hand Fracture",
+"matchup": "UTA@LAL"
+},
+{
+"team": "UTA",
+"player": "Svi Mykhailiuk",
+"status": "Out",
+"reason": "Injury/Illness - Left Calf Strain",
+"matchup": "UTA@LAL"
+},
+{
+"team": "LAL",
+"player": "Luka Doncic",
+"status": "Out",
+"reason": "Injury/Illness - Right Calf Contusion",
+"matchup": "UTA@LAL"
+},
+{
+"team": "LAL",
+"player": "Quentin Grimes",
+"status": "Available",
+"reason": "Injury/Illness - Right Finger Splint",
+"matchup": "UTA@LAL"
+},
+{
+"team": "LAL",
+"player": "Adou Thiero",
+"status": "Questionable",
+"reason": "Injury/Illness - Illness",
+"matchup": "UTA@LAL"
+},
+{
+"team": "LAC",
+"player": "Bradley Beal",
+"status": "Out",
+"reason": "Injury/Illness - Right Knee Injury Management",
+"matchup": "HOU@LAC"
+},
+{
+"team": "LAC",
+"player": "Jordan Miller",
+"status": "Out",
+"reason": "Injury/Illness - Left Rotator Cuff Surgery",
+"matchup": "HOU@LAC"
+},
+{
+"team": "LAC",
+"player": "Yanic Konan Niederhauser",
+"status": "Questionable",
+"reason": "Injury/Illness - Right Toe Injury",
+"matchup": "HOU@LAC"
 }
 ]
 }
