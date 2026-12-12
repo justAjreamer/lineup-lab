@@ -1,50 +1,8 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_09_15PM.pdf",
-"report_time": "2026-12-11 21:15:00",
-"fetched_at": "2026-12-12T02:29:57.638902+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_01_30AM.pdf",
+"report_time": "2026-12-12 01:30:00",
+"fetched_at": "2026-12-12T06:31:48.112808+00:00",
 "rows": [
-{
-"team": "SAS",
-"player": "Dylan Harper",
-"status": "Available",
-"reason": "-",
-"matchup": "SAS@BOS"
-},
-{
-"team": "SAS",
-"player": "Tobias Harris",
-"status": "Out",
-"reason": "Injury/Illness - Left Calf Strain",
-"matchup": "SAS@BOS"
-},
-{
-"team": "SAS",
-"player": "Keldon Johnson",
-"status": "Out",
-"reason": "Injury/Illness - Right Hamstring Strain",
-"matchup": "SAS@BOS"
-},
-{
-"team": "SAS",
-"player": "Luke Kornet",
-"status": "Out",
-"reason": "Personal Reasons",
-"matchup": "SAS@BOS"
-},
-{
-"team": "SAS",
-"player": "Jayden Quaintance",
-"status": "Out",
-"reason": "Injury/Illness - Right Knee Surgery",
-"matchup": "SAS@BOS"
-},
-{
-"team": "SAS",
-"player": "Victor Wembanyama",
-"status": "Available",
-"reason": "-",
-"matchup": "SAS@BOS"
-},
 {
 "team": "MIL",
 "player": "Kasparas Jakucionis",
@@ -224,7 +182,7 @@
 "team": "ORL",
 "player": "Noah Penda",
 "status": "Out",
-"reason": "Injury/Illness - Right Partially torn",
+"reason": "Injury/Illness - Right Partially torn hamstring",
 "matchup": "ORL@PHI"
 },
 {
@@ -237,8 +195,8 @@
 {
 "team": "PHI",
 "player": "Justin Edwards",
-"status": "Questionable",
-"reason": "G League - On Assignment",
+"status": "Available",
+"reason": "-",
 "matchup": "ORL@PHI"
 },
 {
@@ -252,7 +210,7 @@
 "team": "PHI",
 "player": "Dean Wade",
 "status": "Out",
-"reason": "Injury/Illness - Left Hamstring Injury Management; Illness",
+"reason": "Injury/Illness - Left Hamstring Injury",
 "matchup": "ORL@PHI"
 },
 {
@@ -322,7 +280,7 @@
 "team": "CLE",
 "player": "Nae'Qwan Tomlin",
 "status": "Out",
-"reason": "Injury/Illness - Low Back Stress",
+"reason": "Injury/Illness - Low Back Stress Reaction",
 "matchup": "GSW@CLE"
 },
 {
