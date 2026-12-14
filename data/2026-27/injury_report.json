@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_07_45PM.pdf",
-"report_time": "2026-12-13 19:45:00",
-"fetched_at": "2026-12-14T00:55:36.363059+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_11_15PM.pdf",
+"report_time": "2026-12-13 23:15:00",
+"fetched_at": "2026-12-14T04:22:53.235372+00:00",
 "rows": [
 {
 "team": "BOS",
@@ -377,14 +377,14 @@
 {
 "team": "NOP",
 "player": "Bennedict Mathurin",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Left Plantar Fasciitis",
 "matchup": "NOP@SAC"
 },
 {
 "team": "NOP",
 "player": "Karlo Matkovic",
-"status": "Probable",
+"status": "Out",
 "reason": "Injury/Illness - Left Achilles Tendinitis",
 "matchup": "NOP@SAC"
 },
@@ -490,7 +490,7 @@
 "team": "ORL",
 "player": "Noah Penda",
 "status": "Out",
-"reason": "Injury/Illness - Right Hamstring",
+"reason": "Injury/Illness - Right Partially torn hamstring",
 "matchup": "PHI@ORL"
 },
 {
@@ -754,6 +754,13 @@
 },
 {
 "team": "NYK",
+"player": "Jalen Brunson",
+"status": "Questionable",
+"reason": "Injury/Illness - Left Wrist Soreness",
+"matchup": "NYK@HOU"
+},
+{
+"team": "NYK",
 "player": "Jordan Clarkson",
 "status": "Out",
 "reason": "Injury/Illness - Right Plantar Fasciitis",
@@ -868,7 +875,7 @@
 "team": "MIN",
 "player": "Anthony Edwards",
 "status": "Out",
-"reason": "Injury/Illness - Right Knee Arthroscopy",
+"reason": "Injury/Illness - Right Knee",
 "matchup": "MIN@UTA"
 },
 {
@@ -919,6 +926,20 @@
 "status": "Questionable",
 "reason": "Injury/Illness - Right MCL Tear",
 "matchup": "MIN@UTA"
+},
+{
+"team": "LAL",
+"player": "Luka Doncic",
+"status": "Out",
+"reason": "Injury/Illness - Right Calf Contusion",
+"matchup": "NOP@LAL"
+},
+{
+"team": "LAL",
+"player": "Quentin Grimes",
+"status": "Available",
+"reason": "Injury/Illness - Right Finger Splint",
+"matchup": "NOP@LAL"
 }
 ]
 }
