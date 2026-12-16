@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_02_15PM.pdf",
-"report_time": "2026-12-16 14:15:00",
-"fetched_at": "2026-12-16T19:28:00.308841+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_04_30PM.pdf",
+"report_time": "2026-12-16 16:30:00",
+"fetched_at": "2026-12-16T21:41:48.512229+00:00",
 "rows": [
 {
 "team": "CLE",
@@ -76,7 +76,7 @@
 {
 "team": "GSW",
 "player": "Stephen Curry",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Right Elbow Inflammation / Soreness",
 "matchup": "GSW@IND"
 },
@@ -258,7 +258,7 @@
 {
 "team": "DET",
 "player": "Isaiah Joe",
-"status": "Probable",
+"status": "Questionable",
 "reason": "Injury/Illness - Illness",
 "matchup": "PHX@DET"
 },
