@@ -1,12 +1,12 @@
 {
- "fetched_at": "2026-12-15T15:33:19.851913+00:00",
+ "fetched_at": "2026-12-16T04:20:26.525499+00:00",
  "source": "ESPN + NBA injury report",
  "errors": [],
- "new_pbp": 0,
- "espn_injury_rows": 97,
- "official_injury_rows": 18,
- "new_games": 0,
- "ledger_games": 381,
+ "new_pbp": 1,
+ "espn_injury_rows": 99,
+ "official_injury_rows": 134,
+ "new_games": 1,
+ "ledger_games": 382,
  "schedule_games": 1232
 }
-exit=0 at 2026-12-15T15:33Z
+exit=0 at 2026-12-16T04:21Z
