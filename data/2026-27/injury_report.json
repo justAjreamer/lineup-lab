@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_04_30PM.pdf",
-"report_time": "2026-12-16 16:30:00",
-"fetched_at": "2026-12-16T21:41:48.512229+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_05_30PM.pdf",
+"report_time": "2026-12-16 17:30:00",
+"fetched_at": "2026-12-16T22:44:32.764613+00:00",
 "rows": [
 {
 "team": "CLE",
@@ -579,6 +579,13 @@
 },
 {
 "team": "MEM",
+"player": "Quinten Post",
+"status": "Questionable",
+"reason": "Injury/Illness - Left Ankle Sprain",
+"matchup": "MIA@MEM"
+},
+{
+"team": "MEM",
 "player": "Richie Saunders",
 "status": "Out",
 "reason": "Injury/Illness - Right Knee Surgery",
@@ -791,7 +798,7 @@
 "team": "MIL",
 "player": "Jaime Jaquez Jr.",
 "status": "Out",
-"reason": "Injury/Illness - Left Ankle",
+"reason": "Injury/Illness - Left Ankle Inflammation",
 "matchup": "MIL@HOU"
 },
 {
@@ -912,6 +919,69 @@
 "status": "Available",
 "reason": "G League - Two- Way",
 "matchup": "LAL@MIN"
+},
+{
+"team": "PHI",
+"player": "Jaylen Brown",
+"status": "Questionable",
+"reason": "Injury/Illness - Left Hamstring Injury Management",
+"matchup": "DAL@PHI"
+},
+{
+"team": "PHI",
+"player": "Ariel Hukporti",
+"status": "Out",
+"reason": "Injury/Illness - Right Achilles Tendon Rupture / Tear",
+"matchup": "DAL@PHI"
+},
+{
+"team": "PHI",
+"player": "Labaron Philon Jr.",
+"status": "Questionable",
+"reason": "Injury/Illness - Illness",
+"matchup": "DAL@PHI"
+},
+{
+"team": "PHI",
+"player": "Dean Wade",
+"status": "Questionable",
+"reason": "Injury/Illness - Left Hamstring Injury Management",
+"matchup": "DAL@PHI"
+},
+{
+"team": "POR",
+"player": "Jrue Holiday",
+"status": "Doubtful",
+"reason": "Injury/Illness - Left Shoulder Strain",
+"matchup": "POR@IND"
+},
+{
+"team": "POR",
+"player": "Vit Krejci",
+"status": "Out",
+"reason": "Injury/Illness - Left Ankle Fracture",
+"matchup": "POR@IND"
+},
+{
+"team": "POR",
+"player": "Damian Lillard",
+"status": "Out",
+"reason": "Injury/Illness - Right Calf Injury Management",
+"matchup": "POR@IND"
+},
+{
+"team": "POR",
+"player": "Shaedon Sharpe",
+"status": "Out",
+"reason": "Injury/Illness - Right Meniscus Surgery",
+"matchup": "POR@IND"
+},
+{
+"team": "POR",
+"player": "Hansen Yang",
+"status": "Out",
+"reason": "Injury/Illness - Left Ankle Sprain",
+"matchup": "POR@IND"
 }
 ]
 }
