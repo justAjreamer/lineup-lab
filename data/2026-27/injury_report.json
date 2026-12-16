@@ -1,148 +1,8 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_11_15PM.pdf",
-"report_time": "2026-12-15 23:15:00",
-"fetched_at": "2026-12-16T04:20:26.525499+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_01_30AM.pdf",
+"report_time": "2026-12-16 01:30:00",
+"fetched_at": "2026-12-16T06:32:10.484836+00:00",
 "rows": [
-{
-"team": "SAS",
-"player": "De'Aaron Fox",
-"status": "Out",
-"reason": "Injury/Illness - Right Hamstring Strain",
-"matchup": "SAS@CLE"
-},
-{
-"team": "SAS",
-"player": "Dylan Harper",
-"status": "Out",
-"reason": "Injury/Illness - Right Ankle Soreness",
-"matchup": "SAS@CLE"
-},
-{
-"team": "SAS",
-"player": "Keldon Johnson",
-"status": "Out",
-"reason": "Injury/Illness - Right Hamstring Strain",
-"matchup": "SAS@CLE"
-},
-{
-"team": "SAS",
-"player": "Luke Kornet",
-"status": "Out",
-"reason": "Personal Reasons",
-"matchup": "SAS@CLE"
-},
-{
-"team": "SAS",
-"player": "Jayden Quaintance",
-"status": "Out",
-"reason": "Injury/Illness - Right Knee Surgery",
-"matchup": "SAS@CLE"
-},
-{
-"team": "CLE",
-"player": "Zack Austin",
-"status": "Out",
-"reason": "G League - Two- Way",
-"matchup": "SAS@CLE"
-},
-{
-"team": "CLE",
-"player": "Khalifa Diop",
-"status": "Out",
-"reason": "G League - On Assignment",
-"matchup": "SAS@CLE"
-},
-{
-"team": "CLE",
-"player": "Evan Mobley",
-"status": "Available",
-"reason": "Injury/Illness - Illness",
-"matchup": "SAS@CLE"
-},
-{
-"team": "CLE",
-"player": "Nae'Qwan Tomlin",
-"status": "Out",
-"reason": "Injury/Illness - Low Back Stress Reaction",
-"matchup": "SAS@CLE"
-},
-{
-"team": "CLE",
-"player": "Ernest Udeh Jr.",
-"status": "Out",
-"reason": "G League - Two- Way",
-"matchup": "SAS@CLE"
-},
-{
-"team": "DEN",
-"player": "DaRon Holmes II",
-"status": "Out",
-"reason": "G League - On Assignment",
-"matchup": "DEN@POR"
-},
-{
-"team": "DEN",
-"player": "Bryce Hopkins",
-"status": "Out",
-"reason": "G League - Two- Way",
-"matchup": "DEN@POR"
-},
-{
-"team": "DEN",
-"player": "Spencer Jones",
-"status": "Out",
-"reason": "Injury/Illness - Left Thumb Sprain",
-"matchup": "DEN@POR"
-},
-{
-"team": "DEN",
-"player": "Cam Whitmore",
-"status": "Out",
-"reason": "G League - Two- Way",
-"matchup": "DEN@POR"
-},
-{
-"team": "POR",
-"player": "Toumani Camara",
-"status": "Available",
-"reason": "Injury/Illness - Illness",
-"matchup": "DEN@POR"
-},
-{
-"team": "POR",
-"player": "Jrue Holiday",
-"status": "Out",
-"reason": "Injury/Illness - Left Shoulder Strain",
-"matchup": "DEN@POR"
-},
-{
-"team": "POR",
-"player": "Vit Krejci",
-"status": "Out",
-"reason": "Injury/Illness - Left Ankle Fracture",
-"matchup": "DEN@POR"
-},
-{
-"team": "POR",
-"player": "Damian Lillard",
-"status": "Out",
-"reason": "Injury/Illness - Right Calf Injury Management",
-"matchup": "DEN@POR"
-},
-{
-"team": "POR",
-"player": "Shaedon Sharpe",
-"status": "Out",
-"reason": "Injury/Illness - Right Meniscus Surgery",
-"matchup": "DEN@POR"
-},
-{
-"team": "POR",
-"player": "Hansen Yang",
-"status": "Out",
-"reason": "Injury/Illness - Left Ankle Sprain",
-"matchup": "DEN@POR"
-},
 {
 "team": "ORL",
 "player": "Paolo Banchero",
@@ -210,7 +70,7 @@
 "team": "IND",
 "player": "Johnny Furphy",
 "status": "Out",
-"reason": "Return to Competition",
+"reason": "Return to Competition Reconditioning",
 "matchup": "GSW@IND"
 },
 {
@@ -560,7 +420,7 @@
 "team": "TOR",
 "player": "Collin Murray- Boyles",
 "status": "Questionable",
-"reason": "Injury/Illness - Left Shin / Tibia Contusion",
+"reason": "Injury/Illness - Left Shin / Tibia",
 "matchup": "SAS@TOR"
 },
 {
@@ -805,7 +665,7 @@
 "team": "CHI",
 "player": "Caleb Wilson",
 "status": "Out",
-"reason": "Injury/Illness - Right Metacarpal Fracture",
+"reason": "Injury/Illness - Right Metacarpal",
 "matchup": "UTA@CHI"
 },
 {
@@ -924,7 +784,7 @@
 "team": "MIN",
 "player": "Anthony Edwards",
 "status": "Out",
-"reason": "Injury/Illness - Right Knee Arthroscopy",
+"reason": "Injury/Illness - Right Knee",
 "matchup": "LAL@MIN"
 },
 {
