@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_01_00PM.pdf",
-"report_time": "2026-12-18 13:00:00",
-"fetched_at": "2026-12-18T18:05:30.666408+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_02_45PM.pdf",
+"report_time": "2026-12-18 14:45:00",
+"fetched_at": "2026-12-18T19:59:47.823595+00:00",
 "rows": [
 {
 "team": "GSW",
@@ -797,7 +797,7 @@
 {
 "team": "MIL",
 "player": "Nate Ament",
-"status": "Doubtful",
+"status": "Out",
 "reason": "Injury/Illness - Lumbar Spine Spasm",
 "matchup": "PHX@MIL"
 },
@@ -825,8 +825,15 @@
 {
 "team": "MIL",
 "player": "Kyle Kuzma",
-"status": "Probable",
+"status": "Available",
 "reason": "Injury/Illness - Right Adductor Injury Management",
+"matchup": "PHX@MIL"
+},
+{
+"team": "MIL",
+"player": "Caris LeVert",
+"status": "Questionable",
+"reason": "Injury/Illness - Left Knee Soreness",
 "matchup": "PHX@MIL"
 },
 {
@@ -916,7 +923,7 @@
 {
 "team": "NOP",
 "player": "Bryce McGowens",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Flu- Like Symptoms",
 "matchup": "SAC@NOP"
 },
