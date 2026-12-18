@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_06_45PM.pdf",
-"report_time": "2026-12-17 18:45:00",
-"fetched_at": "2026-12-17T23:49:43.357234+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_07_45PM.pdf",
+"report_time": "2026-12-17 19:45:00",
+"fetched_at": "2026-12-18T00:52:30.722847+00:00",
 "rows": [
 {
 "team": "DAL",
@@ -167,7 +167,7 @@
 {
 "team": "ATL",
 "player": "Rafael Castro",
-"status": "Doubtful",
+"status": "Out",
 "reason": "G League - Two- Way",
 "matchup": "ATL@DEN"
 },
@@ -995,6 +995,13 @@
 "player": "Nate Ament",
 "status": "Doubtful",
 "reason": "Injury/Illness - Lumbar Spine Spasm",
+"matchup": "PHX@MIL"
+},
+{
+"team": "MIL",
+"player": "Tyler Herro",
+"status": "Questionable",
+"reason": "Injury/Illness - Right Foot Soreness",
 "matchup": "PHX@MIL"
 },
 {
