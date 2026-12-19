@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_06_45PM.pdf",
-"report_time": "2026-12-18 18:45:00",
-"fetched_at": "2026-12-18T23:51:07.389020+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_07_30PM.pdf",
+"report_time": "2026-12-18 19:30:00",
+"fetched_at": "2026-12-19T00:46:47.111963+00:00",
 "rows": [
 {
 "team": "GSW",
@@ -300,7 +300,7 @@
 {
 "team": "DET",
 "player": "Isaiah Joe",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Illness",
 "matchup": "CLE@DET"
 },
@@ -636,7 +636,7 @@
 {
 "team": "MEM",
 "player": "Quinten Post",
-"status": "Doubtful",
+"status": "Out",
 "reason": "Injury/Illness - Left Ankle Sprain",
 "matchup": "HOU@MEM"
 },
@@ -713,7 +713,7 @@
 {
 "team": "LAL",
 "player": "Luka Doncic",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Right Calf Contusion",
 "matchup": "LAL@MIN"
 },
@@ -825,7 +825,7 @@
 {
 "team": "MIL",
 "player": "Tyler Herro",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Right Foot Soreness",
 "matchup": "PHX@MIL"
 },
@@ -853,7 +853,7 @@
 {
 "team": "MIL",
 "player": "Caris LeVert",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Left Knee Soreness",
 "matchup": "PHX@MIL"
 },
@@ -1108,6 +1108,41 @@
 "status": "Out",
 "reason": "Injury/Illness - Left Fourth Finger Sprain",
 "matchup": "CHI@DAL"
+},
+{
+"team": "DEN",
+"player": "Trevon Brazile",
+"status": "Out",
+"reason": "Injury/Illness - Right Thumb Sprain",
+"matchup": "LAL@DEN"
+},
+{
+"team": "DEN",
+"player": "Kris Dunn",
+"status": "Questionable",
+"reason": "Trade Pending",
+"matchup": "LAL@DEN"
+},
+{
+"team": "DEN",
+"player": "Rui Hachimura",
+"status": "Questionable",
+"reason": "Trade Pending",
+"matchup": "LAL@DEN"
+},
+{
+"team": "DEN",
+"player": "Derrick Jones Jr.",
+"status": "Questionable",
+"reason": "Trade Pending",
+"matchup": "LAL@DEN"
+},
+{
+"team": "DEN",
+"player": "Cam Whitmore",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "LAL@DEN"
 }
 ]
 }
