@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_12_30PM.pdf",
-"report_time": "2026-12-19 12:30:00",
-"fetched_at": "2026-12-19T17:36:18.460405+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_00PM.pdf",
+"report_time": "2026-12-19 14:00:00",
+"fetched_at": "2026-12-19T19:15:15.125860+00:00",
 "rows": [
 {
 "team": "POR",
@@ -53,6 +53,97 @@
 "matchup": "POR@CHA"
 },
 {
+"team": "CHA",
+"player": "Michael Ajayi",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "POR@CHA"
+},
+{
+"team": "CHA",
+"player": "Kylan Boswell",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "POR@CHA"
+},
+{
+"team": "CHA",
+"player": "PJ Hall",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "POR@CHA"
+},
+{
+"team": "CHA",
+"player": "Kon Knueppel",
+"status": "Out",
+"reason": "Injury/Illness - Left Hamstring Strain",
+"matchup": "POR@CHA"
+},
+{
+"team": "CHA",
+"player": "Liam McNeeley",
+"status": "Out",
+"reason": "G League - On Assignment",
+"matchup": "POR@CHA"
+},
+{
+"team": "CHA",
+"player": "Brandon Miller",
+"status": "Probable",
+"reason": "Injury/Illness - Concussion- like symptoms",
+"matchup": "POR@CHA"
+},
+{
+"team": "CHA",
+"player": "Hannes Steinbach",
+"status": "Out",
+"reason": "G League - On Assignment",
+"matchup": "POR@CHA"
+},
+{
+"team": "ORL",
+"player": "Paolo Banchero",
+"status": "Out",
+"reason": "Injury/Illness - Right High Ankle Sprain",
+"matchup": "ORL@ATL"
+},
+{
+"team": "ORL",
+"player": "Wendell Carter Jr.",
+"status": "Questionable",
+"reason": "Injury/Illness - Left Ankle Sprain",
+"matchup": "ORL@ATL"
+},
+{
+"team": "ORL",
+"player": "Jonathan Isaac",
+"status": "Out",
+"reason": "Injury/Illness - Left Knee Injury Management",
+"matchup": "ORL@ATL"
+},
+{
+"team": "ORL",
+"player": "Izaiyah Nelson",
+"status": "Out",
+"reason": "Injury/Illness - Left Ankle injury recovery",
+"matchup": "ORL@ATL"
+},
+{
+"team": "ORL",
+"player": "Noah Penda",
+"status": "Out",
+"reason": "Injury/Illness - Right Partially torn hamstring",
+"matchup": "ORL@ATL"
+},
+{
+"team": "ORL",
+"player": "Franz Wagner",
+"status": "Out",
+"reason": "Injury/Illness - Left Ankle Sprain",
+"matchup": "ORL@ATL"
+},
+{
 "team": "ATL",
 "player": "Rafael Castro",
 "status": "Doubtful",
@@ -98,20 +189,90 @@
 "team": "ATL",
 "player": "Aaron Wiggins",
 "status": "Out",
-"reason": "Injury/Illness - Left Achilles Tendinitis",
+"reason": "Injury/Illness - Left Achilles Tendinitis / Tendinopathy",
 "matchup": "ORL@ATL"
+},
+{
+"team": "CHI",
+"player": "Tobe Awaka",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "CHI@DAL"
+},
+{
+"team": "CHI",
+"player": "Noa Essengue",
+"status": "Questionable",
+"reason": "Injury/Illness - Left Pelvic Contusion",
+"matchup": "CHI@DAL"
+},
+{
+"team": "CHI",
+"player": "Josh Giddey",
+"status": "Probable",
+"reason": "Injury/Illness - Left Shoulder Inflammation / Soreness",
+"matchup": "CHI@DAL"
+},
+{
+"team": "CHI",
+"player": "Tre Jones",
+"status": "Questionable",
+"reason": "Injury/Illness - Illness",
+"matchup": "CHI@DAL"
+},
+{
+"team": "CHI",
+"player": "Drew Peterson",
+"status": "Out",
+"reason": "G League - On Assignment",
+"matchup": "CHI@DAL"
+},
+{
+"team": "CHI",
+"player": "Norman Powell",
+"status": "Questionable",
+"reason": "Injury/Illness - Illness",
+"matchup": "CHI@DAL"
+},
+{
+"team": "CHI",
+"player": "Jaylin Sellers",
+"status": "Out",
+"reason": "G League - On Assignment",
+"matchup": "CHI@DAL"
+},
+{
+"team": "CHI",
+"player": "Jalen Smith",
+"status": "Doubtful",
+"reason": "Injury/Illness - Left Calf Tightness / Soreness",
+"matchup": "CHI@DAL"
+},
+{
+"team": "CHI",
+"player": "Patrick Williams",
+"status": "Probable",
+"reason": "Injury/Illness - Right Hamstring Strain",
+"matchup": "CHI@DAL"
+},
+{
+"team": "CHI",
+"player": "Caleb Wilson",
+"status": "Out",
+"reason": "Injury/Illness - Right Metacarpal Fracture",
+"matchup": "CHI@DAL"
 },
 {
 "team": "DAL",
 "player": "Tarik Biberovic",
-"status": "Doubtful",
+"status": "Out",
 "reason": "Injury/Illness - Right Heel Bursitis",
 "matchup": "CHI@DAL"
 },
 {
 "team": "DAL",
 "player": "Sergio de Larrea",
-"status": "Questionable",
+"status": "Doubtful",
 "reason": "Injury/Illness - Right Knee Sprain",
 "matchup": "CHI@DAL"
 },
