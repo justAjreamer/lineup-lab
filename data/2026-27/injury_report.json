@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_09_45AM.pdf",
-"report_time": "2026-12-19 09:45:00",
-"fetched_at": "2026-12-19T14:59:27.251634+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_12_30PM.pdf",
+"report_time": "2026-12-19 12:30:00",
+"fetched_at": "2026-12-19T17:36:18.460405+00:00",
 "rows": [
 {
 "team": "POR",
@@ -55,7 +55,7 @@
 {
 "team": "ATL",
 "player": "Rafael Castro",
-"status": "Questionable",
+"status": "Doubtful",
 "reason": "G League - Two- Way",
 "matchup": "ORL@ATL"
 },
