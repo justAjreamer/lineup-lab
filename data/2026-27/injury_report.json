@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_06_15PM.pdf",
-"report_time": "2026-12-19 18:15:00",
-"fetched_at": "2026-12-19T23:25:25.575529+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_06_45PM.pdf",
+"report_time": "2026-12-19 18:45:00",
+"fetched_at": "2026-12-19T23:56:45.167265+00:00",
 "rows": [
 {
 "team": "POR",
@@ -202,7 +202,7 @@
 {
 "team": "CHI",
 "player": "Noa Essengue",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Left Pelvic Contusion",
 "matchup": "CHI@DAL"
 },
@@ -244,7 +244,7 @@
 {
 "team": "CHI",
 "player": "Jalen Smith",
-"status": "Doubtful",
+"status": "Out",
 "reason": "Injury/Illness - Left Calf Tightness / Soreness",
 "matchup": "CHI@DAL"
 },
@@ -272,7 +272,7 @@
 {
 "team": "DAL",
 "player": "Sergio de Larrea",
-"status": "Doubtful",
+"status": "Out",
 "reason": "Injury/Illness - Right Knee Sprain",
 "matchup": "CHI@DAL"
 },
@@ -293,7 +293,7 @@
 {
 "team": "DAL",
 "player": "Tobi Lawal",
-"status": "Doubtful",
+"status": "Out",
 "reason": "G League - Two- Way",
 "matchup": "CHI@DAL"
 },
@@ -562,6 +562,41 @@
 "status": "Questionable",
 "reason": "Injury/Illness - Illness",
 "matchup": "HOU@TOR"
+},
+{
+"team": "PHX",
+"player": "Dillon Brooks",
+"status": "Doubtful",
+"reason": "Injury/Illness - Left Knee Soreness",
+"matchup": "PHX@MEM"
+},
+{
+"team": "PHX",
+"player": "Collin Gillespie",
+"status": "Out",
+"reason": "Injury/Illness - Right Ankle Sprain",
+"matchup": "PHX@MEM"
+},
+{
+"team": "PHX",
+"player": "Luke Kennard",
+"status": "Questionable",
+"reason": "Injury/Illness - Cervical Thoracic Sprain",
+"matchup": "PHX@MEM"
+},
+{
+"team": "PHX",
+"player": "Koa Peat",
+"status": "Out",
+"reason": "Injury/Illness - Left Ankle Boney",
+"matchup": "PHX@MEM"
+},
+{
+"team": "PHX",
+"player": "Mark Williams",
+"status": "Out",
+"reason": "Injury/Illness - Left Shoulder Surgery",
+"matchup": "PHX@MEM"
 },
 {
 "team": "MEM",
