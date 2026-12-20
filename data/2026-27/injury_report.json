@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_12_30PM.pdf",
-"report_time": "2026-12-20 12:30:00",
-"fetched_at": "2026-12-20T17:43:08.010997+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_02_30PM.pdf",
+"report_time": "2026-12-20 14:30:00",
+"fetched_at": "2026-12-20T19:32:43.386033+00:00",
 "rows": [
 {
 "team": "WAS",
@@ -13,14 +13,14 @@
 {
 "team": "WAS",
 "player": "Anthony Davis",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Mid / Upper Back Spasm",
 "matchup": "WAS@BKN"
 },
 {
 "team": "WAS",
 "player": "Tre Johnson",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Right Knee Contusion / Bone Bruise",
 "matchup": "WAS@BKN"
 },
@@ -125,7 +125,7 @@
 {
 "team": "TOR",
 "player": "Jamison Battle",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Low Back Tightness",
 "matchup": "HOU@TOR"
 },
@@ -153,14 +153,14 @@
 {
 "team": "TOR",
 "player": "Jakob Poeltl",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Right Oblique Strain",
 "matchup": "HOU@TOR"
 },
 {
 "team": "TOR",
 "player": "Jamal Shead",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Illness",
 "matchup": "HOU@TOR"
 },
@@ -236,6 +236,13 @@
 },
 {
 "team": "MEM",
+"player": "Olivier- Maxence Prosper",
+"status": "Questionable",
+"reason": "Injury/Illness - Head Injury",
+"matchup": "PHX@MEM"
+},
+{
+"team": "MEM",
 "player": "Richie Saunders",
 "status": "Out",
 "reason": "Injury/Illness - Right Knee Surgery",
@@ -293,14 +300,14 @@
 {
 "team": "MIA",
 "player": "Davion Mitchell",
-"status": "Probable",
+"status": "Available",
 "reason": "Injury/Illness - Bilateral Hamstring Soreness",
 "matchup": "SAC@MIA"
 },
 {
 "team": "MIA",
 "player": "Andrew Wiggins",
-"status": "Questionable",
+"status": "Available",
 "reason": "Personal Reasons",
 "matchup": "SAC@MIA"
 },
@@ -357,7 +364,7 @@
 "team": "CLE",
 "player": "Nae'Qwan Tomlin",
 "status": "Out",
-"reason": "Injury/Illness - Low Back Stress",
+"reason": "Injury/Illness - Low Back Stress Reaction",
 "matchup": "UTA@CLE"
 },
 {
@@ -414,6 +421,55 @@
 "player": "Jaylin Williams",
 "status": "Questionable",
 "reason": "Injury/Illness - Low Back Spasms",
+"matchup": "OKC@ATL"
+},
+{
+"team": "ATL",
+"player": "Rafael Castro",
+"status": "Doubtful",
+"reason": "G League - Two- Way",
+"matchup": "OKC@ATL"
+},
+{
+"team": "ATL",
+"player": "Mouhamed Gueye",
+"status": "Out",
+"reason": "Injury/Illness - Left Foot Fracture",
+"matchup": "OKC@ATL"
+},
+{
+"team": "ATL",
+"player": "Jalen Johnson",
+"status": "Out",
+"reason": "Injury/Illness - Left Ankle Sprain",
+"matchup": "OKC@ATL"
+},
+{
+"team": "ATL",
+"player": "CJ McCollum",
+"status": "Out",
+"reason": "Injury/Illness - Left Calf Strain",
+"matchup": "OKC@ATL"
+},
+{
+"team": "ATL",
+"player": "Asa Newell",
+"status": "Out",
+"reason": "Injury/Illness - Left Great Toe Surgery",
+"matchup": "OKC@ATL"
+},
+{
+"team": "ATL",
+"player": "Henri Veesaar",
+"status": "Out",
+"reason": "Injury/Illness - Right ACL Repair / Surgery",
+"matchup": "OKC@ATL"
+},
+{
+"team": "ATL",
+"player": "Aaron Wiggins",
+"status": "Out",
+"reason": "Injury/Illness - Left Achilles Tendinitis / Tendinopathy",
 "matchup": "OKC@ATL"
 },
 {
@@ -517,7 +573,7 @@
 {
 "team": "DET",
 "player": "Jalen Duren",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Right Hamstring Tightness / Soreness",
 "matchup": "DET@BOS"
 },
@@ -531,7 +587,7 @@
 {
 "team": "DET",
 "player": "Isaac Jones",
-"status": "Questionable",
+"status": "Out",
 "reason": "G League - Two- Way",
 "matchup": "DET@BOS"
 },
@@ -608,7 +664,7 @@
 {
 "team": "GSW",
 "player": "Draymond Green",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Left Abdominal Injury Management",
 "matchup": "GSW@MIL"
 },
@@ -636,14 +692,14 @@
 {
 "team": "GSW",
 "player": "Gui Santos",
-"status": "Questionable",
+"status": "Probable",
 "reason": "Injury/Illness - Right Pelvic Contusion",
 "matchup": "GSW@MIL"
 },
 {
 "team": "MIL",
 "player": "Nate Ament",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Lumbar Spine Spasm",
 "matchup": "GSW@MIL"
 },
@@ -664,7 +720,7 @@
 {
 "team": "MIL",
 "player": "Caris LeVert",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Left Patellar Tendinopathy",
 "matchup": "GSW@MIL"
 },
@@ -756,7 +812,7 @@
 "team": "LAC",
 "player": "Yanic Konan Niederhauser",
 "status": "Questionable",
-"reason": "Injury/Illness - Right Toe Injury Management",
+"reason": "Injury/Illness - Right Toe Injury",
 "matchup": "IND@LAC"
 }
 ]
