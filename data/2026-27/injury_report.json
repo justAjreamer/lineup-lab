@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_06_30PM.pdf",
-"report_time": "2026-12-20 18:30:00",
-"fetched_at": "2026-12-20T23:47:55.020811+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_07_30PM.pdf",
+"report_time": "2026-12-20 19:30:00",
+"fetched_at": "2026-12-21T00:34:10.098751+00:00",
 "rows": [
 {
 "team": "WAS",
@@ -587,7 +587,7 @@
 {
 "team": "DET",
 "player": "Javonte Green",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Left Adductor Strain",
 "matchup": "DET@BOS"
 },
@@ -615,7 +615,7 @@
 {
 "team": "DET",
 "player": "Paul Reed",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Right Ankle Sprain",
 "matchup": "DET@BOS"
 },
@@ -664,7 +664,7 @@
 {
 "team": "GSW",
 "player": "Stephen Curry",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Right Elbow Injury Management",
 "matchup": "GSW@MIL"
 },
@@ -678,7 +678,7 @@
 {
 "team": "GSW",
 "player": "De'Anthony Melton",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Left Knee Injury Management",
 "matchup": "GSW@MIL"
 },
@@ -699,7 +699,7 @@
 {
 "team": "GSW",
 "player": "Gui Santos",
-"status": "Probable",
+"status": "Available",
 "reason": "Injury/Illness - Right Pelvic Contusion",
 "matchup": "GSW@MIL"
 },
@@ -713,7 +713,7 @@
 {
 "team": "MIL",
 "player": "Tyler Herro",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Lumbar Spine Spasm",
 "matchup": "GSW@MIL"
 },
