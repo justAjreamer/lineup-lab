@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_04_30PM.pdf",
-"report_time": "2026-12-21 16:30:00",
-"fetched_at": "2026-12-21T21:39:19.843826+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_05_30PM.pdf",
+"report_time": "2026-12-21 17:30:00",
+"fetched_at": "2026-12-21T22:43:57.639324+00:00",
 "rows": [
 {
 "team": "NYK",
@@ -97,7 +97,7 @@
 {
 "team": "PHI",
 "player": "Caleb Love",
-"status": "Out",
+"status": "Available",
 "reason": "G League - Two- Way",
 "matchup": "PHI@CHA"
 },
@@ -300,14 +300,14 @@
 {
 "team": "MIA",
 "player": "Andrew Wiggins",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Low Back Spasms",
 "matchup": "CHI@MIA"
 },
 {
 "team": "POR",
 "player": "Jrue Holiday",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Left Shoulder Inflammation / Soreness",
 "matchup": "POR@BKN"
 },
@@ -384,7 +384,7 @@
 {
 "team": "BKN",
 "player": "Day'Ron Sharpe",
-"status": "Doubtful",
+"status": "Out",
 "reason": "Injury/Illness - Right Hip Impingement",
 "matchup": "POR@BKN"
 },
@@ -799,6 +799,41 @@
 "player": "Jakob Poeltl",
 "status": "Questionable",
 "reason": "Injury/Illness - Right Oblique Strain",
+"matchup": "TOR@WAS"
+},
+{
+"team": "WAS",
+"player": "Justin Champagnie",
+"status": "Out",
+"reason": "Injury/Illness - Right Foot Surgery",
+"matchup": "TOR@WAS"
+},
+{
+"team": "WAS",
+"player": "Tre Johnson",
+"status": "Questionable",
+"reason": "Injury/Illness - Right Knee Contusion / Bone Bruise",
+"matchup": "TOR@WAS"
+},
+{
+"team": "WAS",
+"player": "Will Riley",
+"status": "Questionable",
+"reason": "Injury/Illness - Right Toe Soreness",
+"matchup": "TOR@WAS"
+},
+{
+"team": "WAS",
+"player": "Tristan Vukcevic",
+"status": "Out",
+"reason": "Injury/Illness - Left Hip Impingement",
+"matchup": "TOR@WAS"
+},
+{
+"team": "WAS",
+"player": "Jamir Watkins",
+"status": "Out",
+"reason": "Injury/Illness - Left ACL Repair / Surgery",
 "matchup": "TOR@WAS"
 }
 ]
