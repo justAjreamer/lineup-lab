@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_11_45AM.pdf",
-"report_time": "2026-12-22 11:45:00",
-"fetched_at": "2026-12-22T16:47:27.668374+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_02_45PM.pdf",
+"report_time": "2026-12-22 14:45:00",
+"fetched_at": "2026-12-22T19:54:28.404625+00:00",
 "rows": [
 {
 "team": "TOR",
@@ -55,7 +55,7 @@
 {
 "team": "WAS",
 "player": "Will Riley",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Right Toe Soreness",
 "matchup": "TOR@WAS"
 },
@@ -72,6 +72,13 @@
 "status": "Out",
 "reason": "Injury/Illness - Left ACL Repair / Surgery",
 "matchup": "TOR@WAS"
+},
+{
+"team": "DET",
+"player": "John Collins",
+"status": "Questionable",
+"reason": "Injury/Illness - Right Hamstring Tightness / Soreness",
+"matchup": "DET@OKC"
 },
 {
 "team": "DET",
@@ -105,7 +112,7 @@
 "team": "DET",
 "player": "Taurean Prince",
 "status": "Out",
-"reason": "Injury/Illness - Right Knee",
+"reason": "Injury/Illness - Right Knee Arthroscopy",
 "matchup": "DET@OKC"
 },
 {
@@ -217,14 +224,14 @@
 "team": "DAL",
 "player": "P.J. Washington",
 "status": "Out",
-"reason": "Injury/Illness - Left Fourth Finger Sprain",
+"reason": "Injury/Illness - Left Fourth Finger",
 "matchup": "DAL@GSW"
 },
 {
 "team": "GSW",
 "player": "Jimmy Butler III",
 "status": "Out",
-"reason": "Injury/Illness - Right ACL Repair /",
+"reason": "Injury/Illness - Right ACL Repair / Surgery",
 "matchup": "DAL@GSW"
 },
 {
@@ -275,6 +282,27 @@
 "status": "Out",
 "reason": "Not With Team",
 "matchup": "DAL@GSW"
+},
+{
+"team": "CHI",
+"player": "Noa Essengue",
+"status": "Questionable",
+"reason": "Injury/Illness - Left Hip Contusion",
+"matchup": "CHI@MIA"
+},
+{
+"team": "CHI",
+"player": "Jalen Smith",
+"status": "Out",
+"reason": "Injury/Illness - Left Calf Strain",
+"matchup": "CHI@MIA"
+},
+{
+"team": "CHI",
+"player": "Caleb Wilson",
+"status": "Doubtful",
+"reason": "Injury/Illness - Right Metacarpal Fracture",
+"matchup": "CHI@MIA"
 }
 ]
 }
