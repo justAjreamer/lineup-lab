@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_02_30PM.pdf",
-"report_time": "2026-12-23 14:30:00",
-"fetched_at": "2026-12-23T19:34:45.532426+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_03_45PM.pdf",
+"report_time": "2026-12-23 15:45:00",
+"fetched_at": "2026-12-23T20:52:13.966432+00:00",
 "rows": [
 {
 "team": "CHA",
@@ -872,6 +872,62 @@
 "matchup": "IND@PHX"
 },
 {
+"team": "DAL",
+"player": "Tarik Biberovic",
+"status": "Questionable",
+"reason": "Injury/Illness - Right Heel Bursitis",
+"matchup": "DAL@SAC"
+},
+{
+"team": "DAL",
+"player": "Jett Howard",
+"status": "Out",
+"reason": "Injury/Illness - Right Knee Sprain",
+"matchup": "DAL@SAC"
+},
+{
+"team": "DAL",
+"player": "Kyrie Irving",
+"status": "Out",
+"reason": "Injury/Illness - Left Knee Injury Management",
+"matchup": "DAL@SAC"
+},
+{
+"team": "DAL",
+"player": "Tobi Lawal",
+"status": "Out",
+"reason": "Injury/Illness - Right Ankle Impingement",
+"matchup": "DAL@SAC"
+},
+{
+"team": "DAL",
+"player": "Dereck Lively II",
+"status": "Out",
+"reason": "Injury/Illness - Right Foot Surgery",
+"matchup": "DAL@SAC"
+},
+{
+"team": "DAL",
+"player": "Naji Marshall",
+"status": "Questionable",
+"reason": "Injury/Illness - Right Shoulder Stinger",
+"matchup": "DAL@SAC"
+},
+{
+"team": "DAL",
+"player": "Caleb Martin",
+"status": "Available",
+"reason": "Injury/Illness - Right Thumb Splint",
+"matchup": "DAL@SAC"
+},
+{
+"team": "DAL",
+"player": "P.J. Washington",
+"status": "Out",
+"reason": "Injury/Illness - Left Fourth Finger Sprain",
+"matchup": "DAL@SAC"
+},
+{
 "team": "SAC",
 "player": "Leaky Black",
 "status": "Doubtful",
@@ -933,6 +989,55 @@
 "status": "Questionable",
 "reason": "Injury/Illness - Left Orbital Contusion",
 "matchup": "DEN@LAL"
+},
+{
+"team": "GSW",
+"player": "Charles Bassey",
+"status": "Probable",
+"reason": "Injury/Illness - Illness",
+"matchup": "GSW@LAC"
+},
+{
+"team": "GSW",
+"player": "Jimmy Butler III",
+"status": "Out",
+"reason": "Injury/Illness - Right ACL Repair / Surgery",
+"matchup": "GSW@LAC"
+},
+{
+"team": "GSW",
+"player": "Stephen Curry",
+"status": "Questionable",
+"reason": "Injury/Illness - Right Elbow Injury Management",
+"matchup": "GSW@LAC"
+},
+{
+"team": "GSW",
+"player": "Draymond Green",
+"status": "Questionable",
+"reason": "Injury/Illness - Left Abdominal Injury Management",
+"matchup": "GSW@LAC"
+},
+{
+"team": "GSW",
+"player": "De'Anthony Melton",
+"status": "Out",
+"reason": "Injury/Illness - Left Knee Injury Management",
+"matchup": "GSW@LAC"
+},
+{
+"team": "GSW",
+"player": "Moses Moody",
+"status": "Out",
+"reason": "Injury/Illness - Left Patellar Tendon Repair / Surgery",
+"matchup": "GSW@LAC"
+},
+{
+"team": "GSW",
+"player": "Kristaps Porzingis",
+"status": "Out",
+"reason": "Not With Team",
+"matchup": "GSW@LAC"
 },
 {
 "team": "LAC",
