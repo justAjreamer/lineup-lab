@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_07_30PM.pdf",
-"report_time": "2026-12-22 19:30:00",
-"fetched_at": "2026-12-23T00:41:35.618052+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_08_15PM.pdf",
+"report_time": "2026-12-22 20:15:00",
+"fetched_at": "2026-12-23T01:32:06.049479+00:00",
 "rows": [
 {
 "team": "TOR",
@@ -968,6 +968,97 @@
 "status": "Out",
 "reason": "Injury/Illness - Left Shoulder Surgery",
 "matchup": "IND@PHX"
+},
+{
+"team": "SAC",
+"player": "Leaky Black",
+"status": "Doubtful",
+"reason": "Injury/Illness - Left Ankle Soreness",
+"matchup": "DAL@SAC"
+},
+{
+"team": "SAC",
+"player": "Keegan Murray",
+"status": "Out",
+"reason": "Injury/Illness - Left Ankle Injury Management",
+"matchup": "DAL@SAC"
+},
+{
+"team": "SAC",
+"player": "Daeqwon Plowden",
+"status": "Questionable",
+"reason": "Injury/Illness - Left Shoulder Inflammation / Soreness",
+"matchup": "DAL@SAC"
+},
+{
+"team": "SAC",
+"player": "Domantas Sabonis",
+"status": "Questionable",
+"reason": "Injury/Illness - Left Left Thigh Soreness",
+"matchup": "DAL@SAC"
+},
+{
+"team": "SAC",
+"player": "Ben Simmons",
+"status": "Out",
+"reason": "Injury/Illness - Right Achilles Tendon Repair / Surgery",
+"matchup": "DAL@SAC"
+},
+{
+"team": "DEN",
+"player": "Trevon Brazile",
+"status": "Out",
+"reason": "Injury/Illness - Right Thumb Sprain",
+"matchup": "DEN@LAL"
+},
+{
+"team": "DEN",
+"player": "Cam Whitmore",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "DEN@LAL"
+},
+{
+"team": "LAL",
+"player": "Quentin Grimes",
+"status": "Available",
+"reason": "Injury/Illness - Right Finger Splint",
+"matchup": "DEN@LAL"
+},
+{
+"team": "LAL",
+"player": "Adou Thiero",
+"status": "Questionable",
+"reason": "Injury/Illness - Left Orbital Contusion",
+"matchup": "DEN@LAL"
+},
+{
+"team": "LAC",
+"player": "Bradley Beal",
+"status": "Out",
+"reason": "Injury/Illness - Right Knee Injury Management",
+"matchup": "GSW@LAC"
+},
+{
+"team": "LAC",
+"player": "Isaiah Jackson",
+"status": "Out",
+"reason": "Injury/Illness - Illness",
+"matchup": "GSW@LAC"
+},
+{
+"team": "LAC",
+"player": "Jordan Miller",
+"status": "Out",
+"reason": "Injury/Illness - Left Rotator Cuff Surgery",
+"matchup": "GSW@LAC"
+},
+{
+"team": "LAC",
+"player": "Keaton Wagler",
+"status": "Out",
+"reason": "Injury/Illness - Left Adductor / Groin Soreness / Tightness",
+"matchup": "GSW@LAC"
 }
 ]
 }
