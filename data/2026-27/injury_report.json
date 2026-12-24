@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_03_45PM.pdf",
-"report_time": "2026-12-23 15:45:00",
-"fetched_at": "2026-12-23T20:52:13.966432+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_07_30PM.pdf",
+"report_time": "2026-12-23 19:30:00",
+"fetched_at": "2026-12-24T00:43:21.118951+00:00",
 "rows": [
 {
 "team": "CHA",
@@ -111,7 +111,7 @@
 {
 "team": "CLE",
 "player": "Peyton Watson",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Low Back Soreness",
 "matchup": "CLE@WAS"
 },
@@ -125,7 +125,7 @@
 {
 "team": "WAS",
 "player": "Anthony Davis",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Mid back Soreness",
 "matchup": "CLE@WAS"
 },
@@ -181,7 +181,7 @@
 {
 "team": "ATL",
 "player": "Rafael Castro",
-"status": "Questionable",
+"status": "Out",
 "reason": "G League - Two- Way",
 "matchup": "DET@ATL"
 },
@@ -230,7 +230,7 @@
 {
 "team": "CHI",
 "player": "Noa Essengue",
-"status": "Doubtful",
+"status": "Out",
 "reason": "Injury/Illness - Left Hip Contusion",
 "matchup": "CHI@MIA"
 },
@@ -244,7 +244,7 @@
 {
 "team": "CHI",
 "player": "Patrick Williams",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Right Hamstring Tightness / Soreness",
 "matchup": "CHI@MIA"
 },
@@ -286,14 +286,14 @@
 {
 "team": "HOU",
 "player": "Tari Eason",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Right Big Toe Inflammation",
 "matchup": "HOU@PHI"
 },
 {
 "team": "HOU",
 "player": "Marcus Smart",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Low Back Tightness",
 "matchup": "HOU@PHI"
 },
@@ -328,7 +328,7 @@
 {
 "team": "PHI",
 "player": "Rayan Rupert",
-"status": "Probable",
+"status": "Available",
 "reason": "Personal Reasons",
 "matchup": "HOU@PHI"
 },
@@ -363,7 +363,7 @@
 {
 "team": "POR",
 "player": "Robert Williams III",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Left Knee Soreness",
 "matchup": "POR@BOS"
 },
@@ -377,28 +377,28 @@
 {
 "team": "BOS",
 "player": "Devin Carter",
-"status": "Questionable",
+"status": "Available",
 "reason": "G League - Two- Way",
 "matchup": "POR@BOS"
 },
 {
 "team": "BOS",
 "player": "Christopher Cenac Jr.",
-"status": "Questionable",
+"status": "Available",
 "reason": "G League - On Assignment",
 "matchup": "POR@BOS"
 },
 {
 "team": "BOS",
 "player": "Dillon Mitchell",
-"status": "Questionable",
+"status": "Available",
 "reason": "G League - Two- Way",
 "matchup": "POR@BOS"
 },
 {
 "team": "BOS",
 "player": "Neemias Queta",
-"status": "Probable",
+"status": "Available",
 "reason": "Injury/Illness - Right Knee Contusion / Bone Bruise",
 "matchup": "POR@BOS"
 },
@@ -482,7 +482,7 @@
 {
 "team": "NYK",
 "player": "Jalen Brunson",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Left Wrist Soreness",
 "matchup": "UTA@NYK"
 },
@@ -545,7 +545,7 @@
 {
 "team": "MIN",
 "player": "Bones Hyland",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Right Ankle Sprain",
 "matchup": "MIN@MIL"
 },
@@ -559,7 +559,7 @@
 {
 "team": "MIL",
 "player": "Nate Ament",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Lumbar Spine Spasm",
 "matchup": "MIN@MIL"
 },
@@ -699,7 +699,7 @@
 {
 "team": "TOR",
 "player": "Jamison Battle",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Left Ankle Sprain",
 "matchup": "TOR@MEM"
 },
@@ -727,14 +727,14 @@
 {
 "team": "TOR",
 "player": "Jakob Poeltl",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Right Oblique Strain",
 "matchup": "TOR@MEM"
 },
 {
 "team": "MEM",
 "player": "Cedric Coward",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Neck Soreness",
 "matchup": "TOR@MEM"
 },
@@ -761,6 +761,13 @@
 },
 {
 "team": "MEM",
+"player": "Jahmai Mashack",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "TOR@MEM"
+},
+{
+"team": "MEM",
 "player": "Quinten Post",
 "status": "Out",
 "reason": "Injury/Illness - Left Ankle Sprain",
@@ -776,7 +783,7 @@
 {
 "team": "MEM",
 "player": "Jaylen Wells",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Neck Soreness",
 "matchup": "TOR@MEM"
 },
@@ -930,8 +937,15 @@
 {
 "team": "SAC",
 "player": "Leaky Black",
-"status": "Doubtful",
+"status": "Out",
 "reason": "Injury/Illness - Left Ankle Soreness",
+"matchup": "DAL@SAC"
+},
+{
+"team": "SAC",
+"player": "Jonathan Mogbo",
+"status": "Out",
+"reason": "G League - Two- Way",
 "matchup": "DAL@SAC"
 },
 {
@@ -943,16 +957,23 @@
 },
 {
 "team": "SAC",
+"player": "Sean Pedulla",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "DAL@SAC"
+},
+{
+"team": "SAC",
 "player": "Daeqwon Plowden",
-"status": "Questionable",
-"reason": "Injury/Illness - Left Shoulder Inflammation / Soreness",
+"status": "Available",
+"reason": "-",
 "matchup": "DAL@SAC"
 },
 {
 "team": "SAC",
 "player": "Domantas Sabonis",
-"status": "Questionable",
-"reason": "Injury/Illness - Left Thigh Soreness",
+"status": "Available",
+"reason": "-",
 "matchup": "DAL@SAC"
 },
 {
@@ -1008,7 +1029,7 @@
 "team": "GSW",
 "player": "Stephen Curry",
 "status": "Questionable",
-"reason": "Injury/Illness - Right Elbow Injury Management",
+"reason": "Injury/Illness - Right Elbow Injury",
 "matchup": "GSW@LAC"
 },
 {
