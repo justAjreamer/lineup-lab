@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_07_30PM.pdf",
-"report_time": "2026-12-23 19:30:00",
-"fetched_at": "2026-12-24T00:43:21.118951+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_08_30PM.pdf",
+"report_time": "2026-12-23 20:30:00",
+"fetched_at": "2026-12-24T01:39:11.532600+00:00",
 "rows": [
 {
 "team": "CHA",
@@ -790,7 +790,7 @@
 {
 "team": "IND",
 "player": "Johnny Furphy",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Left Knee Injury Management",
 "matchup": "IND@PHX"
 },
@@ -811,14 +811,14 @@
 {
 "team": "IND",
 "player": "T.J. McConnell",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Left Hamstring Injury Management",
 "matchup": "IND@PHX"
 },
 {
 "team": "IND",
 "player": "Kelly Oubre Jr.",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Illness",
 "matchup": "IND@PHX"
 },
@@ -832,21 +832,21 @@
 {
 "team": "IND",
 "player": "Braden Smith",
-"status": "Questionable",
-"reason": "Injury/Illness - Illness",
+"status": "Out",
+"reason": "G League - Two- Way",
 "matchup": "IND@PHX"
 },
 {
 "team": "IND",
 "player": "Ivica Zubac",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Left Ankle Soreness",
 "matchup": "IND@PHX"
 },
 {
 "team": "PHX",
 "player": "Miles Bridges",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Left Foot/Ankle Sprain",
 "matchup": "IND@PHX"
 },
@@ -860,7 +860,7 @@
 {
 "team": "PHX",
 "player": "Collin Gillespie",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Right Ankle Sprain",
 "matchup": "IND@PHX"
 },
@@ -869,6 +869,13 @@
 "player": "Koa Peat",
 "status": "Out",
 "reason": "Injury/Illness - Left Ankle Boney Edema",
+"matchup": "IND@PHX"
+},
+{
+"team": "PHX",
+"player": "Drew Timme",
+"status": "Out",
+"reason": "G League - Two- Way",
 "matchup": "IND@PHX"
 },
 {
@@ -1007,7 +1014,7 @@
 {
 "team": "LAL",
 "player": "Adou Thiero",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Left Orbital Contusion",
 "matchup": "DEN@LAL"
 },
@@ -1029,7 +1036,7 @@
 "team": "GSW",
 "player": "Stephen Curry",
 "status": "Questionable",
-"reason": "Injury/Illness - Right Elbow Injury",
+"reason": "Injury/Illness - Right Elbow Injury Management",
 "matchup": "GSW@LAC"
 },
 {
