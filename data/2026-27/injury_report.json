@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_11_30AM.pdf",
-"report_time": "2026-12-25 11:30:00",
-"fetched_at": "2026-12-25T16:36:45.261114+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_02_15PM.pdf",
+"report_time": "2026-12-25 14:15:00",
+"fetched_at": "2026-12-25T19:18:04.521717+00:00",
 "rows": [
 {
 "team": "MIA",
@@ -139,7 +139,7 @@
 {
 "team": "MIN",
 "player": "Jonathan Kuminga",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Right Foot / Heel Injury Management",
 "matchup": "OKC@MIN"
 },
