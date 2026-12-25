@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_02_15PM.pdf",
-"report_time": "2026-12-25 14:15:00",
-"fetched_at": "2026-12-25T19:18:04.521717+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_30PM.pdf",
+"report_time": "2026-12-25 15:30:00",
+"fetched_at": "2026-12-25T20:48:42.388564+00:00",
 "rows": [
 {
 "team": "MIA",
@@ -20,7 +20,7 @@
 {
 "team": "PHI",
 "player": "Adem Bona",
-"status": "Probable",
+"status": "Available",
 "reason": "Injury/Illness - Right Hamstring Tightness / Soreness",
 "matchup": "PHI@LAL"
 },
@@ -166,6 +166,13 @@
 },
 {
 "team": "DEN",
+"player": "Rui Hachimura",
+"status": "Out",
+"reason": "Injury/Illness - Illness",
+"matchup": "DEN@GSW"
+},
+{
+"team": "DEN",
 "player": "Spencer Jones",
 "status": "Out",
 "reason": "Injury/Illness - Left Thumb Sprain",
@@ -196,7 +203,7 @@
 "team": "GSW",
 "player": "De'Anthony Melton",
 "status": "Out",
-"reason": "Injury/Illness - Left Knee Injury",
+"reason": "Injury/Illness - Left Knee Injury Management",
 "matchup": "DEN@GSW"
 },
 {
