@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-24T20:49:11.735772+00:00",
+ "fetched_at": "2026-12-25T00:38:40.359815+00:00",
  "source": "ESPN + NBA injury report",
  "errors": [],
  "new_pbp": 0,
- "espn_injury_rows": 108,
- "official_injury_rows": 2,
+ "espn_injury_rows": 111,
+ "official_injury_rows": 27,
  "new_games": 0,
  "ledger_games": 453,
  "schedule_games": 1232
