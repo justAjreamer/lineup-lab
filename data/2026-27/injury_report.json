@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_08_15PM.pdf",
-"report_time": "2026-12-24 20:15:00",
-"fetched_at": "2026-12-25T01:30:21.721487+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_11_30AM.pdf",
+"report_time": "2026-12-25 11:30:00",
+"fetched_at": "2026-12-25T16:36:45.261114+00:00",
 "rows": [
 {
 "team": "MIA",
@@ -237,7 +237,7 @@
 {
 "team": "NYK",
 "player": "Jordan Clarkson",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Right Plantar Fasciitis",
 "matchup": "SAS@NYK"
 },
