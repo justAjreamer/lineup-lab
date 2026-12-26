@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_10_30AM.pdf",
-"report_time": "2026-12-26 10:30:00",
-"fetched_at": "2026-12-26T15:42:17.175366+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_01_00PM.pdf",
+"report_time": "2026-12-26 13:00:00",
+"fetched_at": "2026-12-26T18:03:31.451909+00:00",
 "rows": [
 {
 "team": "POR",
@@ -40,6 +40,13 @@
 },
 {
 "team": "WAS",
+"player": "Deandre Ayton",
+"status": "Available",
+"reason": "Injury/Illness - Illness",
+"matchup": "POR@WAS"
+},
+{
+"team": "WAS",
 "player": "Justin Champagnie",
 "status": "Out",
 "reason": "Injury/Illness - Right Foot Surgery",
@@ -48,14 +55,14 @@
 {
 "team": "WAS",
 "player": "Anthony Davis",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Mid back soreness",
 "matchup": "POR@WAS"
 },
 {
 "team": "WAS",
 "player": "Kyshawn George",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Right Groin Soreness",
 "matchup": "POR@WAS"
 },
@@ -237,14 +244,14 @@
 {
 "team": "NOP",
 "player": "Bennedict Mathurin",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Left Plantar Fasciitis",
 "matchup": "NOP@BKN"
 },
 {
 "team": "NOP",
 "player": "Karlo Matkovic",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Left Achilles Tendinitis",
 "matchup": "NOP@BKN"
 },
@@ -343,7 +350,7 @@
 "team": "ORL",
 "player": "Goga Bitadze",
 "status": "Out",
-"reason": "Injury/Illness - Left Ruptured pectoral tendon",
+"reason": "Injury/Illness - Left Ruptured pectoral",
 "matchup": "TOR@ORL"
 },
 {
@@ -370,7 +377,7 @@
 {
 "team": "ORL",
 "player": "Jase Richardson",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Concussion Protocol",
 "matchup": "TOR@ORL"
 },
@@ -419,7 +426,7 @@
 {
 "team": "CHI",
 "player": "Noa Essengue",
-"status": "Questionable",
+"status": "Probable",
 "reason": "Injury/Illness - Left Hip Contusion",
 "matchup": "DET@CHI"
 },
@@ -433,14 +440,14 @@
 {
 "team": "CHI",
 "player": "Patrick Williams",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Right Hamstring Tightness / Soreness",
 "matchup": "DET@CHI"
 },
 {
 "team": "CHI",
 "player": "Caleb Wilson",
-"status": "Questionable",
+"status": "Probable",
 "reason": "Injury/Illness - Right Metacarpal Fracture",
 "matchup": "DET@CHI"
 },
@@ -475,7 +482,7 @@
 {
 "team": "DAL",
 "player": "Tarik Biberovic",
-"status": "Questionable",
+"status": "Probable",
 "reason": "Injury/Illness - Right Heel Bursitis",
 "matchup": "PHX@DAL"
 },
@@ -496,7 +503,7 @@
 {
 "team": "DAL",
 "player": "Tobi Lawal",
-"status": "Questionable",
+"status": "Doubtful",
 "reason": "Injury/Illness - Right Ankle Impingement",
 "matchup": "PHX@DAL"
 },
@@ -510,7 +517,7 @@
 {
 "team": "DAL",
 "player": "Naji Marshall",
-"status": "Questionable",
+"status": "Probable",
 "reason": "Injury/Illness - Right Shoulder Stinger",
 "matchup": "PHX@DAL"
 },
