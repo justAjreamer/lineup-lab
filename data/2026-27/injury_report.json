@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_07_15PM.pdf",
-"report_time": "2026-12-25 19:15:00",
-"fetched_at": "2026-12-26T00:29:54.223390+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_08_15PM.pdf",
+"report_time": "2026-12-25 20:15:00",
+"fetched_at": "2026-12-26T01:27:43.571011+00:00",
 "rows": [
 {
 "team": "MIA",
@@ -793,6 +793,41 @@
 "status": "Out",
 "reason": "Injury/Illness - Left Fourth Finger Sprain",
 "matchup": "PHX@DAL"
+},
+{
+"team": "MEM",
+"player": "GG Jackson",
+"status": "Out",
+"reason": "Injury/Illness - Left 5th Metatarsal Fracture",
+"matchup": "MEM@LAC"
+},
+{
+"team": "MEM",
+"player": "Ty Jerome",
+"status": "Out",
+"reason": "Injury/Illness - Right Hamstring Strain",
+"matchup": "MEM@LAC"
+},
+{
+"team": "MEM",
+"player": "Karim Lopez",
+"status": "Out",
+"reason": "Injury/Illness - Right Hamstring Strain",
+"matchup": "MEM@LAC"
+},
+{
+"team": "MEM",
+"player": "Quinten Post",
+"status": "Out",
+"reason": "Injury/Illness - Left Ankle Sprain",
+"matchup": "MEM@LAC"
+},
+{
+"team": "MEM",
+"player": "Richie Saunders",
+"status": "Out",
+"reason": "Injury/Illness - Right Knee Surgery",
+"matchup": "MEM@LAC"
 }
 ]
 }
