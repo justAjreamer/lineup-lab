@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_01_00PM.pdf",
-"report_time": "2026-12-26 13:00:00",
-"fetched_at": "2026-12-26T18:03:31.451909+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_02_30PM.pdf",
+"report_time": "2026-12-26 14:30:00",
+"fetched_at": "2026-12-26T19:38:42.782727+00:00",
 "rows": [
 {
 "team": "POR",
@@ -83,7 +83,7 @@
 {
 "team": "CHA",
 "player": "Grayson Allen",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Right Knee Inflammation",
 "matchup": "CHA@ATL"
 },
@@ -111,7 +111,7 @@
 {
 "team": "ATL",
 "player": "Rafael Castro",
-"status": "Questionable",
+"status": "Out",
 "reason": "G League - Two- Way",
 "matchup": "CHA@ATL"
 },
@@ -400,6 +400,13 @@
 "player": "Jalen Duren",
 "status": "Out",
 "reason": "Injury/Illness - Right Hamstring Injury Management",
+"matchup": "DET@CHI"
+},
+{
+"team": "DET",
+"player": "Elijah Harkless",
+"status": "Out",
+"reason": "G League - Two- Way",
 "matchup": "DET@CHI"
 },
 {
