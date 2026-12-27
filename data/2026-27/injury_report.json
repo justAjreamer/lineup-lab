@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_06_45PM.pdf",
-"report_time": "2026-12-26 18:45:00",
-"fetched_at": "2026-12-26T23:57:45.217907+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_07_45PM.pdf",
+"report_time": "2026-12-26 19:45:00",
+"fetched_at": "2026-12-27T00:58:24.189415+00:00",
 "rows": [
 {
 "team": "POR",
@@ -482,7 +482,7 @@
 {
 "team": "PHX",
 "player": "Collin Gillespie",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Right Ankle Sprain",
 "matchup": "PHX@DAL"
 },
@@ -495,6 +495,20 @@
 },
 {
 "team": "PHX",
+"player": "Pat Spencer",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "PHX@DAL"
+},
+{
+"team": "PHX",
+"player": "Drew Timme",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "PHX@DAL"
+},
+{
+"team": "PHX",
 "player": "Mark Williams",
 "status": "Out",
 "reason": "Injury/Illness - Left Shoulder Surgery",
@@ -503,7 +517,7 @@
 {
 "team": "DAL",
 "player": "Tarik Biberovic",
-"status": "Probable",
+"status": "Available",
 "reason": "Injury/Illness - Right Heel Bursitis",
 "matchup": "PHX@DAL"
 },
@@ -524,7 +538,7 @@
 {
 "team": "DAL",
 "player": "Tobi Lawal",
-"status": "Doubtful",
+"status": "Out",
 "reason": "Injury/Illness - Right Ankle Impingement",
 "matchup": "PHX@DAL"
 },
@@ -538,7 +552,7 @@
 {
 "team": "DAL",
 "player": "Naji Marshall",
-"status": "Probable",
+"status": "Available",
 "reason": "Injury/Illness - Right Shoulder Stinger",
 "matchup": "PHX@DAL"
 },
@@ -877,6 +891,69 @@
 "status": "Doubtful",
 "reason": "Injury/Illness - Left Ankle Sprain",
 "matchup": "ATL@SAS"
+},
+{
+"team": "DEN",
+"player": "Trevon Brazile",
+"status": "Out",
+"reason": "Injury/Illness - Right Thumb Sprain",
+"matchup": "IND@DEN"
+},
+{
+"team": "DEN",
+"player": "DeMar DeRozan",
+"status": "Out",
+"reason": "Personal Reasons",
+"matchup": "IND@DEN"
+},
+{
+"team": "DEN",
+"player": "Rui Hachimura",
+"status": "Doubtful",
+"reason": "Injury/Illness - Illness",
+"matchup": "IND@DEN"
+},
+{
+"team": "DEN",
+"player": "Spencer Jones",
+"status": "Out",
+"reason": "Injury/Illness - Left Thumb Sprain",
+"matchup": "IND@DEN"
+},
+{
+"team": "GSW",
+"player": "Jimmy Butler III",
+"status": "Out",
+"reason": "Injury/Illness - Right ACL Repair / Surgery",
+"matchup": "MIN@GSW"
+},
+{
+"team": "GSW",
+"player": "Stephen Curry",
+"status": "Probable",
+"reason": "Injury/Illness - Right Elbow Injury Management",
+"matchup": "MIN@GSW"
+},
+{
+"team": "GSW",
+"player": "De'Anthony Melton",
+"status": "Out",
+"reason": "Injury/Illness - Left Knee Injury Management",
+"matchup": "MIN@GSW"
+},
+{
+"team": "GSW",
+"player": "Moses Moody",
+"status": "Out",
+"reason": "Injury/Illness - Left Patellar Tendon Repair / Surgery",
+"matchup": "MIN@GSW"
+},
+{
+"team": "GSW",
+"player": "Kristaps Porzingis",
+"status": "Out",
+"reason": "Not With Team",
+"matchup": "MIN@GSW"
 }
 ]
 }
