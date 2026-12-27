@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_01_15PM.pdf",
-"report_time": "2026-12-27 13:15:00",
-"fetched_at": "2026-12-27T18:28:06.077068+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_02_45PM.pdf",
+"report_time": "2026-12-27 14:45:00",
+"fetched_at": "2026-12-27T19:57:52.530769+00:00",
 "rows": [
 {
 "team": "OKC",
@@ -83,7 +83,7 @@
 {
 "team": "HOU",
 "player": "Jabari Smith Jr.",
-"status": "Probable",
+"status": "Available",
 "reason": "Injury/Illness - Right Ankle Sprain",
 "matchup": "OKC@HOU"
 },
@@ -259,7 +259,7 @@
 "team": "ORL",
 "player": "Kevin Porter Jr.",
 "status": "Questionable",
-"reason": "Injury/Illness - Left Hip soreness",
+"reason": "Injury/Illness - Right Hip soreness",
 "matchup": "MIL@ORL"
 },
 {
@@ -422,6 +422,55 @@
 "status": "Out",
 "reason": "G League - Two- Way",
 "matchup": "WAS@CLE"
+},
+{
+"team": "ATL",
+"player": "Mouhamed Gueye",
+"status": "Out",
+"reason": "Injury/Illness - Left Foot Fracture",
+"matchup": "ATL@SAS"
+},
+{
+"team": "ATL",
+"player": "Jalen Johnson",
+"status": "Out",
+"reason": "Injury/Illness - Left Ankle Sprain",
+"matchup": "ATL@SAS"
+},
+{
+"team": "ATL",
+"player": "Corey Kispert",
+"status": "Out",
+"reason": "Personal Reasons",
+"matchup": "ATL@SAS"
+},
+{
+"team": "ATL",
+"player": "CJ McCollum",
+"status": "Out",
+"reason": "Injury/Illness - Left Calf Strain",
+"matchup": "ATL@SAS"
+},
+{
+"team": "ATL",
+"player": "Asa Newell",
+"status": "Out",
+"reason": "Injury/Illness - Left Great Toe Surgery",
+"matchup": "ATL@SAS"
+},
+{
+"team": "ATL",
+"player": "Henri Veesaar",
+"status": "Out",
+"reason": "Injury/Illness - Right ACL Repair / Surgery",
+"matchup": "ATL@SAS"
+},
+{
+"team": "ATL",
+"player": "Aaron Wiggins",
+"status": "Out",
+"reason": "Injury/Illness - Left Achilles Tendinitis / Tendinopathy",
+"matchup": "ATL@SAS"
 },
 {
 "team": "SAS",
