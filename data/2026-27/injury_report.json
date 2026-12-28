@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_07_00PM.pdf",
-"report_time": "2026-12-27 19:00:00",
-"fetched_at": "2026-12-28T00:11:57.719529+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_08_15PM.pdf",
+"report_time": "2026-12-27 20:15:00",
+"fetched_at": "2026-12-28T01:27:23.816731+00:00",
 "rows": [
 {
 "team": "OKC",
@@ -706,7 +706,7 @@
 {
 "team": "MIN",
 "player": "Jonathan Kuminga",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Right Foot / Heel Injury Management",
 "matchup": "MIN@GSW"
 },
@@ -734,7 +734,7 @@
 {
 "team": "GSW",
 "player": "Stephen Curry",
-"status": "Probable",
+"status": "Available",
 "reason": "Injury/Illness - Right Elbow Injury Management",
 "matchup": "MIN@GSW"
 },
@@ -783,14 +783,14 @@
 {
 "team": "MEM",
 "player": "Kris Murray",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Low Back Soreness",
 "matchup": "MEM@LAL"
 },
 {
 "team": "MEM",
 "player": "Scotty Pippen Jr.",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Low Back Soreness",
 "matchup": "MEM@LAL"
 },
@@ -811,14 +811,14 @@
 {
 "team": "LAL",
 "player": "Cameron Carr",
-"status": "Doubtful",
+"status": "Out",
 "reason": "Injury/Illness - Right Hip Contusion",
 "matchup": "MEM@LAL"
 },
 {
 "team": "LAL",
 "player": "Luka Doncic",
-"status": "Doubtful",
+"status": "Out",
 "reason": "Injury/Illness - Right Quadriceps Contusion",
 "matchup": "MEM@LAL"
 },
@@ -832,7 +832,7 @@
 {
 "team": "LAL",
 "player": "Austin Reaves",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Illness",
 "matchup": "MEM@LAL"
 },
@@ -846,7 +846,7 @@
 {
 "team": "PHI",
 "player": "Joel Embiid",
-"status": "Doubtful",
+"status": "Questionable",
 "reason": "Injury/Illness - Left Ankle Sprain/Bone Bruise",
 "matchup": "PHI@LAC"
 },
@@ -895,7 +895,7 @@
 {
 "team": "LAC",
 "player": "Baba Miller",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Right Foot",
 "matchup": "PHI@LAC"
 },
@@ -989,6 +989,27 @@
 "status": "Questionable",
 "reason": "G League - Two- Way",
 "matchup": "CLE@BOS"
+},
+{
+"team": "PHX",
+"player": "Dillon Brooks",
+"status": "Out",
+"reason": "Injury/Illness - Left Knee Tendon Strain",
+"matchup": "GSW@PHX"
+},
+{
+"team": "PHX",
+"player": "Koa Peat",
+"status": "Out",
+"reason": "Injury/Illness - Left Ankle Boney Edema",
+"matchup": "GSW@PHX"
+},
+{
+"team": "PHX",
+"player": "Mark Williams",
+"status": "Out",
+"reason": "Injury/Illness - Left Shoulder Surgery",
+"matchup": "GSW@PHX"
 }
 ]
 }
