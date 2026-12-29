@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_12_00PM.pdf",
-"report_time": "2026-12-29 12:00:00",
-"fetched_at": "2026-12-29T17:16:42.032227+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_03_30PM.pdf",
+"report_time": "2026-12-29 15:30:00",
+"fetched_at": "2026-12-29T20:46:01.631507+00:00",
 "rows": [
 {
 "team": "CHI",
@@ -111,14 +111,14 @@
 {
 "team": "LAC",
 "player": "Darius Garland",
-"status": "Questionable",
+"status": "Doubtful",
 "reason": "Injury/Illness - Left Ankle Sprain",
 "matchup": "LAC@IND"
 },
 {
 "team": "LAC",
 "player": "Isaiah Jackson",
-"status": "Questionable",
+"status": "Probable",
 "reason": "Injury/Illness - Illness",
 "matchup": "LAC@IND"
 },
@@ -132,7 +132,7 @@
 {
 "team": "LAC",
 "player": "Baba Miller",
-"status": "Questionable",
+"status": "Probable",
 "reason": "Injury/Illness - Right Foot Inflammation / Soreness",
 "matchup": "LAC@IND"
 },
@@ -216,7 +216,7 @@
 {
 "team": "ORL",
 "player": "Jase Richardson",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Concussion Protocol",
 "matchup": "ORL@CHA"
 },
@@ -330,6 +330,13 @@
 "player": "Kyle Kuzma",
 "status": "Out",
 "reason": "Injury/Illness - Right External Oblique Muscle Strain",
+"matchup": "MIL@OKC"
+},
+{
+"team": "MIL",
+"player": "Ryan Rollins",
+"status": "Out",
+"reason": "Injury/Illness - Lumbar Spine Spasm",
 "matchup": "MIL@OKC"
 },
 {
@@ -537,6 +544,13 @@
 },
 {
 "team": "PHI",
+"player": "Jaylen Brown",
+"status": "Questionable",
+"reason": "Injury/Illness - Left Hamstring Injury Management",
+"matchup": "PHI@SAC"
+},
+{
+"team": "PHI",
 "player": "Joel Embiid",
 "status": "Questionable",
 "reason": "Sprain/Bone Bruise Injury Injury/Illness - Left Ankle Management",
@@ -553,7 +567,7 @@
 "team": "PHI",
 "player": "LeBron James",
 "status": "Questionable",
-"reason": "Injury/Illness - Low Back/Sciatica Management",
+"reason": "Injury/Illness - Low Back/Sciatica",
 "matchup": "PHI@SAC"
 },
 {
@@ -596,6 +610,13 @@
 "player": "Quadir Copeland",
 "status": "Out",
 "reason": "G League - Two- Way",
+"matchup": "HOU@LAL"
+},
+{
+"team": "HOU",
+"player": "Tari Eason",
+"status": "Questionable",
+"reason": "Injury/Illness - Left IT Band Tightness",
 "matchup": "HOU@LAL"
 },
 {
