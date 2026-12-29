@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_06_15PM.pdf",
-"report_time": "2026-12-28 18:15:00",
-"fetched_at": "2026-12-28T23:21:32.775576+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_07_00PM.pdf",
+"report_time": "2026-12-28 19:00:00",
+"fetched_at": "2026-12-29T00:16:46.907672+00:00",
 "rows": [
 {
 "team": "NOP",
@@ -630,7 +630,7 @@
 "team": "OKC",
 "player": "Jaylin Williams",
 "status": "Out",
-"reason": "Injury/Illness - Illness/ Reconditioning",
+"reason": "Injury/Illness - Illness",
 "matchup": "MIL@OKC"
 },
 {
