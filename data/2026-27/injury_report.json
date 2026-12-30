@@ -1,12 +1,12 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_11_45AM.pdf",
-"report_time": "2026-12-30 11:45:00",
-"fetched_at": "2026-12-30T17:01:05.110238+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_03_00PM.pdf",
+"report_time": "2026-12-30 15:00:00",
+"fetched_at": "2026-12-30T20:13:26.772830+00:00",
 "rows": [
 {
 "team": "NOP",
 "player": "Saddiq Bey",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Illness",
 "matchup": "NOP@DET"
 },
@@ -29,6 +29,13 @@
 "player": "Jaron Pierre Jr.",
 "status": "Out",
 "reason": "G League - Two- Way",
+"matchup": "NOP@DET"
+},
+{
+"team": "NOP",
+"player": "Michael Porter Jr.",
+"status": "Questionable",
+"reason": "Injury/Illness - Illness",
 "matchup": "NOP@DET"
 },
 {
@@ -97,14 +104,14 @@
 {
 "team": "WAS",
 "player": "Kyshawn George",
-"status": "Questionable",
-"reason": "Injury/Illness - Right Groin Soreness",
+"status": "Out",
+"reason": "Injury/Illness - Right Groin Strain",
 "matchup": "WAS@TOR"
 },
 {
 "team": "WAS",
 "player": "Will Riley",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Migraine",
 "matchup": "WAS@TOR"
 },
@@ -145,6 +152,13 @@
 },
 {
 "team": "TOR",
+"player": "Tyreke Key",
+"status": "Available",
+"reason": "G League - Two- Way",
+"matchup": "WAS@TOR"
+},
+{
+"team": "TOR",
 "player": "Kawhi Leonard",
 "status": "Out",
 "reason": "Injury/Illness - Left Knee Surgery",
@@ -158,10 +172,59 @@
 "matchup": "WAS@TOR"
 },
 {
+"team": "TOR",
+"player": "Malachi Smith",
+"status": "Available",
+"reason": "G League - Two- Way",
+"matchup": "WAS@TOR"
+},
+{
 "team": "BOS",
 "player": "Devin Carter",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Right Wrist Sprain",
+"matchup": "BOS@CHI"
+},
+{
+"team": "CHI",
+"player": "Tobe Awaka",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "BOS@CHI"
+},
+{
+"team": "CHI",
+"player": "Nic Claxton",
+"status": "Probable",
+"reason": "Injury/Illness - Left Midfoot Sprain",
+"matchup": "BOS@CHI"
+},
+{
+"team": "CHI",
+"player": "Zach Collins",
+"status": "Probable",
+"reason": "Injury/Illness - Illness",
+"matchup": "BOS@CHI"
+},
+{
+"team": "CHI",
+"player": "Jaylin Sellers",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "BOS@CHI"
+},
+{
+"team": "CHI",
+"player": "Jalen Smith",
+"status": "Out",
+"reason": "Injury/Illness - Left Calf Strain",
+"matchup": "BOS@CHI"
+},
+{
+"team": "CHI",
+"player": "Dailyn Swain",
+"status": "Out",
+"reason": "G League - On Assignment",
 "matchup": "BOS@CHI"
 },
 {
@@ -181,7 +244,7 @@
 {
 "team": "NYK",
 "player": "Landry Shamet",
-"status": "Probable",
+"status": "Available",
 "reason": "Injury/Illness - Right Calf Strain",
 "matchup": "NYK@UTA"
 },
@@ -197,6 +260,13 @@
 "player": "Josh Green",
 "status": "Out",
 "reason": "Injury/Illness - Right Ankle Sprain",
+"matchup": "NYK@UTA"
+},
+{
+"team": "UTA",
+"player": "Jaxson Hayes",
+"status": "Questionable",
+"reason": "Injury/Illness - Left Knee Tendinitis",
 "matchup": "NYK@UTA"
 },
 {
@@ -226,6 +296,27 @@
 "status": "Out",
 "reason": "Injury/Illness - Right Adductor Strain",
 "matchup": "NYK@UTA"
+},
+{
+"team": "PHI",
+"player": "Joel Embiid",
+"status": "Out",
+"reason": "Sprain/Bone Bruise Injury Injury/Illness - Left Ankle Management",
+"matchup": "PHI@PHX"
+},
+{
+"team": "PHI",
+"player": "Ariel Hukporti",
+"status": "Out",
+"reason": "Injury/Illness - Right Achilles Tendon Rupture / Tear",
+"matchup": "PHI@PHX"
+},
+{
+"team": "PHI",
+"player": "LeBron James",
+"status": "Out",
+"reason": "Injury/Illness - Low Back/Sciatica Management",
+"matchup": "PHI@PHX"
 },
 {
 "team": "PHX",
