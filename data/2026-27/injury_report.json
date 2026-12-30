@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_03_00PM.pdf",
-"report_time": "2026-12-30 15:00:00",
-"fetched_at": "2026-12-30T20:13:26.772830+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_04_30PM.pdf",
+"report_time": "2026-12-30 16:30:00",
+"fetched_at": "2026-12-30T21:37:52.068472+00:00",
 "rows": [
 {
 "team": "NOP",
@@ -340,6 +340,41 @@
 "matchup": "PHI@PHX"
 },
 {
+"team": "HOU",
+"player": "Kevin Durant",
+"status": "Out",
+"reason": "Rest",
+"matchup": "HOU@GSW"
+},
+{
+"team": "HOU",
+"player": "Tari Eason",
+"status": "Questionable",
+"reason": "Injury/Illness - Left IT Band Tightness",
+"matchup": "HOU@GSW"
+},
+{
+"team": "HOU",
+"player": "Julian Phillips",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "HOU@GSW"
+},
+{
+"team": "HOU",
+"player": "Alperen Sengun",
+"status": "Questionable",
+"reason": "Injury/Illness - Right Hand Sprain",
+"matchup": "HOU@GSW"
+},
+{
+"team": "HOU",
+"player": "Fred VanVleet",
+"status": "Out",
+"reason": "Injury/Illness - Right Knee Injury Management",
+"matchup": "HOU@GSW"
+},
+{
 "team": "GSW",
 "player": "Jimmy Butler III",
 "status": "Out",
@@ -372,6 +407,13 @@
 "player": "Moses Moody",
 "status": "Out",
 "reason": "Not With Team",
+"matchup": "HOU@GSW"
+},
+{
+"team": "GSW",
+"player": "Gary Payton II",
+"status": "Questionable",
+"reason": "Injury/Illness - Left Knee Effusion / Swelling",
 "matchup": "HOU@GSW"
 },
 {
