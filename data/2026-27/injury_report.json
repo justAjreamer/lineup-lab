@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_08_00PM.pdf",
-"report_time": "2026-12-30 20:00:00",
-"fetched_at": "2026-12-31T01:16:30.538529+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_08_45PM.pdf",
+"report_time": "2026-12-30 20:45:00",
+"fetched_at": "2026-12-31T01:49:33.162262+00:00",
 "rows": [
 {
 "team": "NOP",
@@ -356,7 +356,7 @@
 {
 "team": "HOU",
 "player": "Tari Eason",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Left IT Band Tightness",
 "matchup": "HOU@GSW"
 },
@@ -433,7 +433,7 @@
 {
 "team": "GSW",
 "player": "Will Richard",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Left Low Back Soreness",
 "matchup": "HOU@GSW"
 },
@@ -795,6 +795,34 @@
 "matchup": "DEN@MIN"
 },
 {
+"team": "BKN",
+"player": "Chaney Johnson",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "BKN@SAC"
+},
+{
+"team": "BKN",
+"player": "Drake Powell",
+"status": "Out",
+"reason": "G League - On Assignment",
+"matchup": "BKN@SAC"
+},
+{
+"team": "BKN",
+"player": "Ben Saraf",
+"status": "Out",
+"reason": "G League - On Assignment",
+"matchup": "BKN@SAC"
+},
+{
+"team": "BKN",
+"player": "Nolan Traore",
+"status": "Out",
+"reason": "Injury/Illness - Right Hamstring Strain",
+"matchup": "BKN@SAC"
+},
+{
 "team": "SAC",
 "player": "Leaky Black",
 "status": "Out",
@@ -882,7 +910,7 @@
 "team": "OKC",
 "player": "Chet Holmgren",
 "status": "Out",
-"reason": "Injury/Illness - Right Knee/ Injury Recovery",
+"reason": "Injury/Illness - Right Knee/ Injury",
 "matchup": "MIA@OKC"
 },
 {
