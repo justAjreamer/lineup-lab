@@ -1,441 +1,14 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_08_45PM.pdf",
-"report_time": "2026-12-30 20:45:00",
-"fetched_at": "2026-12-31T01:49:33.162262+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_12_00PM.pdf",
+"report_time": "2026-12-31 12:00:00",
+"fetched_at": "2026-12-31T17:13:38.905362+00:00",
 "rows": [
 {
-"team": "NOP",
-"player": "Saddiq Bey",
-"status": "Out",
-"reason": "Injury/Illness - Illness",
-"matchup": "NOP@DET"
-},
-{
-"team": "NOP",
-"player": "Malik Dia",
+"team": "SAS",
+"player": "Maliq Brown",
 "status": "Out",
 "reason": "G League - Two- Way",
-"matchup": "NOP@DET"
-},
-{
-"team": "NOP",
-"player": "AJ Johnson",
-"status": "Out",
-"reason": "G League - On Assignment",
-"matchup": "NOP@DET"
-},
-{
-"team": "NOP",
-"player": "Jaron Pierre Jr.",
-"status": "Out",
-"reason": "G League - Two- Way",
-"matchup": "NOP@DET"
-},
-{
-"team": "NOP",
-"player": "Michael Porter Jr.",
-"status": "Out",
-"reason": "Injury/Illness - Illness",
-"matchup": "NOP@DET"
-},
-{
-"team": "NOP",
-"player": "Julian Reese",
-"status": "Out",
-"reason": "G League - Two- Way",
-"matchup": "NOP@DET"
-},
-{
-"team": "DET",
-"player": "John Collins",
-"status": "Out",
-"reason": "Injury/Illness - Left Ankle Sprain",
-"matchup": "NOP@DET"
-},
-{
-"team": "DET",
-"player": "Cade Cunningham",
-"status": "Out",
-"reason": "Injury/Illness - Right Knee Tendinopathy",
-"matchup": "NOP@DET"
-},
-{
-"team": "DET",
-"player": "Jalen Duren",
-"status": "Available",
-"reason": "Injury/Illness - Right Hamstring Injury Management",
-"matchup": "NOP@DET"
-},
-{
-"team": "DET",
-"player": "Ugonna Onyenso",
-"status": "Out",
-"reason": "G League - Two- Way",
-"matchup": "NOP@DET"
-},
-{
-"team": "DET",
-"player": "Taurean Prince",
-"status": "Out",
-"reason": "Injury/Illness - Right Knee Arthroscopy",
-"matchup": "NOP@DET"
-},
-{
-"team": "DET",
-"player": "Tolu Smith",
-"status": "Available",
-"reason": "Injury/Illness - Right Knee Sprain",
-"matchup": "NOP@DET"
-},
-{
-"team": "WAS",
-"player": "Justin Champagnie",
-"status": "Out",
-"reason": "Injury/Illness - Right Foot Surgery",
-"matchup": "WAS@TOR"
-},
-{
-"team": "WAS",
-"player": "Anthony Davis",
-"status": "Out",
-"reason": "Not With Team",
-"matchup": "WAS@TOR"
-},
-{
-"team": "WAS",
-"player": "Kyshawn George",
-"status": "Out",
-"reason": "Injury/Illness - Right Groin Strain",
-"matchup": "WAS@TOR"
-},
-{
-"team": "WAS",
-"player": "Will Riley",
-"status": "Out",
-"reason": "Injury/Illness - Migraine",
-"matchup": "WAS@TOR"
-},
-{
-"team": "WAS",
-"player": "Tristan Vukcevic",
-"status": "Out",
-"reason": "Injury/Illness - Left Hip Impingement",
-"matchup": "WAS@TOR"
-},
-{
-"team": "WAS",
-"player": "Jamir Watkins",
-"status": "Out",
-"reason": "Injury/Illness - Left ACL Repair / Surgery",
-"matchup": "WAS@TOR"
-},
-{
-"team": "TOR",
-"player": "Scottie Barnes",
-"status": "Out",
-"reason": "Injury/Illness - Right Knee Strain",
-"matchup": "WAS@TOR"
-},
-{
-"team": "TOR",
-"player": "Nate Bittle",
-"status": "Available",
-"reason": "Injury/Illness - Right Shin / Tibia Inflammation",
-"matchup": "WAS@TOR"
-},
-{
-"team": "TOR",
-"player": "Trayce Jackson- Davis",
-"status": "Out",
-"reason": "Injury/Illness - Left Ankle Sprain",
-"matchup": "WAS@TOR"
-},
-{
-"team": "TOR",
-"player": "Tyreke Key",
-"status": "Available",
-"reason": "G League - Two- Way",
-"matchup": "WAS@TOR"
-},
-{
-"team": "TOR",
-"player": "Kawhi Leonard",
-"status": "Out",
-"reason": "Injury/Illness - Left Knee Surgery",
-"matchup": "WAS@TOR"
-},
-{
-"team": "TOR",
-"player": "Immanuel Quickley",
-"status": "Out",
-"reason": "Injury/Illness - Right Finger Sprain",
-"matchup": "WAS@TOR"
-},
-{
-"team": "TOR",
-"player": "Malachi Smith",
-"status": "Available",
-"reason": "G League - Two- Way",
-"matchup": "WAS@TOR"
-},
-{
-"team": "BOS",
-"player": "Devin Carter",
-"status": "Out",
-"reason": "Injury/Illness - Right Wrist Sprain",
-"matchup": "BOS@CHI"
-},
-{
-"team": "CHI",
-"player": "Tobe Awaka",
-"status": "Out",
-"reason": "G League - Two- Way",
-"matchup": "BOS@CHI"
-},
-{
-"team": "CHI",
-"player": "Nic Claxton",
-"status": "Available",
-"reason": "Injury/Illness - Left Midfoot Sprain",
-"matchup": "BOS@CHI"
-},
-{
-"team": "CHI",
-"player": "Zach Collins",
-"status": "Available",
-"reason": "-",
-"matchup": "BOS@CHI"
-},
-{
-"team": "CHI",
-"player": "Jaylin Sellers",
-"status": "Out",
-"reason": "G League - Two- Way",
-"matchup": "BOS@CHI"
-},
-{
-"team": "CHI",
-"player": "Jalen Smith",
-"status": "Out",
-"reason": "Injury/Illness - Left Calf Strain",
-"matchup": "BOS@CHI"
-},
-{
-"team": "CHI",
-"player": "Dailyn Swain",
-"status": "Out",
-"reason": "G League - On Assignment",
-"matchup": "BOS@CHI"
-},
-{
-"team": "NYK",
-"player": "Mohamed Diawara",
-"status": "Out",
-"reason": "Injury/Illness - Left Calf Strain",
-"matchup": "NYK@UTA"
-},
-{
-"team": "NYK",
-"player": "Miles McBride",
-"status": "Out",
-"reason": "Injury/Illness - Left Athletic Pubalgia",
-"matchup": "NYK@UTA"
-},
-{
-"team": "NYK",
-"player": "Landry Shamet",
-"status": "Available",
-"reason": "Injury/Illness - Right Calf Strain",
-"matchup": "NYK@UTA"
-},
-{
-"team": "UTA",
-"player": "Jonas Aidoo",
-"status": "Out",
-"reason": "G League - Two- Way",
-"matchup": "NYK@UTA"
-},
-{
-"team": "UTA",
-"player": "Josh Green",
-"status": "Out",
-"reason": "Injury/Illness - Right Ankle Sprain",
-"matchup": "NYK@UTA"
-},
-{
-"team": "UTA",
-"player": "Jaxson Hayes",
-"status": "Out",
-"reason": "Injury/Illness - Left Knee Tendinitis",
-"matchup": "NYK@UTA"
-},
-{
-"team": "UTA",
-"player": "Chucky Hepburn",
-"status": "Out",
-"reason": "G League - Two- Way",
-"matchup": "NYK@UTA"
-},
-{
-"team": "UTA",
-"player": "Harrison Ingram",
-"status": "Out",
-"reason": "G League - Two- Way",
-"matchup": "NYK@UTA"
-},
-{
-"team": "UTA",
-"player": "Jusuf Nurkic",
-"status": "Out",
-"reason": "Injury/Illness - Right Foot / Heel Injury Management",
-"matchup": "NYK@UTA"
-},
-{
-"team": "UTA",
-"player": "Darryn Peterson",
-"status": "Out",
-"reason": "Injury/Illness - Right Adductor Strain",
-"matchup": "NYK@UTA"
-},
-{
-"team": "PHI",
-"player": "Joel Embiid",
-"status": "Out",
-"reason": "Sprain/Bone Bruise Injury Injury/Illness - Left Ankle Management",
-"matchup": "PHI@PHX"
-},
-{
-"team": "PHI",
-"player": "Ariel Hukporti",
-"status": "Out",
-"reason": "Injury/Illness - Right Achilles Tendon Rupture / Tear",
-"matchup": "PHI@PHX"
-},
-{
-"team": "PHI",
-"player": "LeBron James",
-"status": "Out",
-"reason": "Injury/Illness - Low Back/Sciatica Management",
-"matchup": "PHI@PHX"
-},
-{
-"team": "PHX",
-"player": "Dillon Brooks",
-"status": "Out",
-"reason": "Injury/Illness - Left Knee Tendon Strain",
-"matchup": "PHI@PHX"
-},
-{
-"team": "PHX",
-"player": "Koa Peat",
-"status": "Out",
-"reason": "Injury/Illness - Left Ankle Boney Edema",
-"matchup": "PHI@PHX"
-},
-{
-"team": "PHX",
-"player": "Duop Reath",
-"status": "Out",
-"reason": "G League - Two- Way",
-"matchup": "PHI@PHX"
-},
-{
-"team": "PHX",
-"player": "Mark Williams",
-"status": "Out",
-"reason": "Injury/Illness - Left Shoulder Surgery",
-"matchup": "PHI@PHX"
-},
-{
-"team": "HOU",
-"player": "Kevin Durant",
-"status": "Out",
-"reason": "Rest",
-"matchup": "HOU@GSW"
-},
-{
-"team": "HOU",
-"player": "Tari Eason",
-"status": "Out",
-"reason": "Injury/Illness - Left IT Band Tightness",
-"matchup": "HOU@GSW"
-},
-{
-"team": "HOU",
-"player": "Julian Phillips",
-"status": "Out",
-"reason": "G League - Two- Way",
-"matchup": "HOU@GSW"
-},
-{
-"team": "HOU",
-"player": "Alperen Sengun",
-"status": "Questionable",
-"reason": "Injury/Illness - Right Hand Sprain",
-"matchup": "HOU@GSW"
-},
-{
-"team": "HOU",
-"player": "Fred VanVleet",
-"status": "Out",
-"reason": "Injury/Illness - Right Knee Injury Management",
-"matchup": "HOU@GSW"
-},
-{
-"team": "GSW",
-"player": "Jimmy Butler III",
-"status": "Out",
-"reason": "Injury/Illness - Right ACL Repair / Surgery",
-"matchup": "HOU@GSW"
-},
-{
-"team": "GSW",
-"player": "Stephen Curry",
-"status": "Out",
-"reason": "Injury/Illness - Right Knee Contusion / Bone Bruise",
-"matchup": "HOU@GSW"
-},
-{
-"team": "GSW",
-"player": "Draymond Green",
-"status": "Out",
-"reason": "Not With Team",
-"matchup": "HOU@GSW"
-},
-{
-"team": "GSW",
-"player": "De'Anthony Melton",
-"status": "Out",
-"reason": "Injury/Illness - Left Knee Injury Management",
-"matchup": "HOU@GSW"
-},
-{
-"team": "GSW",
-"player": "Moses Moody",
-"status": "Out",
-"reason": "Not With Team",
-"matchup": "HOU@GSW"
-},
-{
-"team": "GSW",
-"player": "Gary Payton II",
-"status": "Out",
-"reason": "Injury/Illness - Left Knee Effusion / Swelling",
-"matchup": "HOU@GSW"
-},
-{
-"team": "GSW",
-"player": "Kristaps Porzingis",
-"status": "Out",
-"reason": "Not With Team",
-"matchup": "HOU@GSW"
-},
-{
-"team": "GSW",
-"player": "Will Richard",
-"status": "Available",
-"reason": "Injury/Illness - Left Low Back Soreness",
-"matchup": "HOU@GSW"
+"matchup": "SAS@CHA"
 },
 {
 "team": "SAS",
@@ -449,6 +22,13 @@
 "player": "Keldon Johnson",
 "status": "Out",
 "reason": "Injury/Illness - Right Hamstring Strain",
+"matchup": "SAS@CHA"
+},
+{
+"team": "SAS",
+"player": "David Jones Garcia",
+"status": "Out",
+"reason": "G League - Two- Way",
 "matchup": "SAS@CHA"
 },
 {
@@ -484,6 +64,13 @@
 "player": "Coby White",
 "status": "Out",
 "reason": "Injury/Illness - Left Groin Strain",
+"matchup": "SAS@CHA"
+},
+{
+"team": "CHA",
+"player": "Grant Williams",
+"status": "Out",
+"reason": "Personal Reasons",
 "matchup": "SAS@CHA"
 },
 {
@@ -525,7 +112,7 @@
 "team": "LAC",
 "player": "Keaton Wagler",
 "status": "Questionable",
-"reason": "Injury/Illness - Left Shoulder Soreness",
+"reason": "Injury/Illness - Left Shoulder",
 "matchup": "LAC@CLE"
 },
 {
@@ -679,7 +266,7 @@
 "team": "ORL",
 "player": "Izaiyah Nelson",
 "status": "Out",
-"reason": "Injury/Illness - Left ankle injury",
+"reason": "Injury/Illness - Left ankle injury recovery",
 "matchup": "ORL@IND"
 },
 {
@@ -861,7 +448,7 @@
 "team": "SAC",
 "player": "Ben Simmons",
 "status": "Out",
-"reason": "Injury/Illness - Right Achilles Tendon Repair / Surgery",
+"reason": "Injury/Illness - Right Achilles Tendon",
 "matchup": "BKN@SAC"
 },
 {
@@ -910,7 +497,7 @@
 "team": "OKC",
 "player": "Chet Holmgren",
 "status": "Out",
-"reason": "Injury/Illness - Right Knee/ Injury",
+"reason": "Injury/Illness - Right Knee/ Injury Recovery",
 "matchup": "MIA@OKC"
 },
 {
