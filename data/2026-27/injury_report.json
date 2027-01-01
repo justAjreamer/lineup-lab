@@ -1,7 +1,7 @@
 {
-"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_03_45PM.pdf",
-"report_time": "2027-01-01 15:45:00",
-"fetched_at": "2027-01-01T20:51:03.539005+00:00",
+"url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_04_30PM.pdf",
+"report_time": "2027-01-01 16:30:00",
+"fetched_at": "2027-01-01T21:48:05.872328+00:00",
 "rows": [
 {
 "team": "SAS",
@@ -83,14 +83,14 @@
 {
 "team": "WAS",
 "player": "Will Riley",
-"status": "Questionable",
+"status": "Out",
 "reason": "Injury/Illness - Migraine",
 "matchup": "SAS@WAS"
 },
 {
 "team": "WAS",
 "player": "Alex Sarr",
-"status": "Questionable",
+"status": "Available",
 "reason": "Injury/Illness - Right Thumb Sprain",
 "matchup": "SAS@WAS"
 },
@@ -478,6 +478,41 @@
 "status": "Out",
 "reason": "Injury/Illness - Right Adductor Strain",
 "matchup": "BOS@UTA"
+},
+{
+"team": "CHI",
+"player": "Tobe Awaka",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "LAL@CHI"
+},
+{
+"team": "CHI",
+"player": "Josh Giddey",
+"status": "Questionable",
+"reason": "Injury/Illness - Right Low Back Spasms",
+"matchup": "LAL@CHI"
+},
+{
+"team": "CHI",
+"player": "Jaylin Sellers",
+"status": "Out",
+"reason": "G League - Two- Way",
+"matchup": "LAL@CHI"
+},
+{
+"team": "CHI",
+"player": "Jalen Smith",
+"status": "Out",
+"reason": "Injury/Illness - Left Calf Strain",
+"matchup": "LAL@CHI"
+},
+{
+"team": "CHI",
+"player": "Dailyn Swain",
+"status": "Out",
+"reason": "G League - On Assignment",
+"matchup": "LAL@CHI"
 }
 ]
 }
